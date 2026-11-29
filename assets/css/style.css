@@ -17930,16 +17930,49 @@ body.light .part-spec-row div span {
 }
 
 /* --- 2. MOBILE NAVBAR STYLING: RTL & THEME BUTTONS & AUTH BUTTONS --- */
+.navbar > .container,
+.navbar > .container-fluid {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+}
+
+.mobile-header-actions {
+    display: none !important;
+}
+
+@media (max-width: 1199px) {
+    .mobile-header-actions {
+        display: flex !important;
+        align-items: center !important;
+        gap: 8px !important;
+        flex-shrink: 0 !important;
+    }
+}
+
+.mobile-header-tools {
+    display: flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+}
+
 .mobile-header-tools .rtl-pill-btn {
-    min-width: 68px !important;
-    height: 34px !important;
-    padding: 0 12px !important;
-    font-size: 12px !important;
+    min-width: 60px !important;
+    height: 32px !important;
+    padding: 0 10px !important;
+    font-size: 11.5px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
 }
 
 .mobile-header-tools .circle-tool {
-    width: 34px !important;
-    height: 34px !important;
+    width: 32px !important;
+    height: 32px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
 }
 
 .mobile-nav-auth .btn {
@@ -17952,10 +17985,213 @@ body.light .part-spec-row div span {
 /* Ensure mobile toggler button has crisp contrast in both themes */
 .navbar-toggler {
     border: 1px solid rgba(255, 255, 255, 0.2) !important;
-    padding: 6px 10px !important;
+    padding: 5px 9px !important;
     border-radius: 6px !important;
+    height: 34px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
 }
 
 body.light .navbar-toggler {
     border-color: #cbd5e1 !important;
+}
+
+@media (max-width: 480px) {
+    .navbar > .container,
+    .navbar > .container-fluid {
+        padding-left: 12px !important;
+        padding-right: 12px !important;
+    }
+
+    .navbar-brand {
+        font-size: 1.1rem !important;
+        gap: 6px !important;
+        max-width: calc(100% - 150px) !important;
+    }
+
+    .navbar-brand .brand-mark {
+        width: 30px !important;
+        height: 30px !important;
+        font-size: 14px !important;
+    }
+
+    .navbar-brand .brand-copy {
+        font-size: 16px !important;
+    }
+
+    .navbar-brand .brand-copy small {
+        font-size: 7.5px !important;
+        letter-spacing: 0.1em !important;
+    }
+
+    .mobile-header-actions {
+        gap: 5px !important;
+    }
+
+    .mobile-header-tools {
+        gap: 4px !important;
+    }
+
+    .mobile-header-tools .rtl-pill-btn {
+        min-width: 50px !important;
+        height: 29px !important;
+        padding: 0 7px !important;
+        font-size: 10.5px !important;
+    }
+
+    .mobile-header-tools .circle-tool {
+        width: 29px !important;
+        height: 29px !important;
+        font-size: 12px !important;
+    }
+
+    .navbar-toggler {
+        padding: 4px 6px !important;
+        height: 29px !important;
+        font-size: 1rem !important;
+    }
+}
+
+/* ==========================================================================
+   3. UNIVERSAL HERO SECTIONS MOBILE RESPONSIVENESS & ZERO OVERFLOW
+   ========================================================================== */
+html, body {
+    overflow-x: hidden !important;
+    max-width: 100% !important;
+    width: 100% !important;
+}
+
+@media (max-width: 991px) {
+    /* Convert all hero flex rows to vertical column flow so elements stack naturally */
+    .services-hero,
+    .about-hero,
+    .equip-hero,
+    .ind-hero,
+    .journal-hero,
+    .contact-hero,
+    .home-hero,
+    .home2-hero {
+        min-height: auto !important;
+        padding: 65px 0 40px !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        justify-content: flex-start !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        overflow-x: hidden !important;
+    }
+
+    .services-hero .hero-content-container,
+    .about-hero .hero-content-container,
+    .ind-hero .container-fluid,
+    .equip-hero .container,
+    .home2-hero .hero-main-container,
+    .journal-hero .container,
+    .contact-hero .container {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+        padding-left: 14px !important;
+        padding-right: 14px !important;
+        box-sizing: border-box !important;
+    }
+
+    /* Fix bottom strips: stack cleanly under hero text instead of floating side-by-side */
+    .services-bottom-strip-wrapper,
+    .about-bottom-strip-wrapper,
+    .ind-bottom-strip-wrapper {
+        position: relative !important;
+        bottom: auto !important;
+        left: 0 !important;
+        right: 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin-top: 30px !important;
+        padding: 0 14px !important;
+        box-sizing: border-box !important;
+        z-index: 4 !important;
+    }
+
+    .about-strip-bar {
+        width: 100% !important;
+        max-width: 100% !important;
+        flex-direction: column !important;
+        padding: 14px 16px !important;
+        box-sizing: border-box !important;
+        margin: 0 !important;
+        gap: 14px !important;
+    }
+
+    .strip-grid {
+        display: grid !important;
+        grid-template-columns: repeat(2, 1fr) !important;
+        width: 100% !important;
+        gap: 12px !important;
+        box-sizing: border-box !important;
+    }
+
+    .strip-node {
+        display: flex !important;
+        align-items: center !important;
+        gap: 10px !important;
+    }
+
+    .strip-node-text .strip-sub {
+        font-size: 11px !important;
+    }
+
+    .strip-node-text .strip-main {
+        font-size: 16px !important;
+    }
+
+    /* Prevent Bootstrap negative gutters from causing horizontal scroll */
+    .row {
+        --bs-gutter-x: 1rem !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+
+    .col, [class*="col-"] {
+        padding-left: 8px !important;
+        padding-right: 8px !important;
+        max-width: 100% !important;
+        box-sizing: border-box !important;
+    }
+
+    /* Prevent oversized hero titles from causing horizontal scroll */
+    .services-hero-title,
+    .about-hero-title,
+    .equip-hero-title,
+    .ind-hero-title,
+    .journal-hero-title,
+    .contact-hero-title,
+    .home2-template-hero-title {
+        font-size: clamp(2rem, 7.5vw, 2.75rem) !important;
+        line-height: 1.15 !important;
+        word-break: break-word !important;
+        overflow-wrap: break-word !important;
+    }
+
+    .hero-gold-sweep-wrap {
+        max-width: 100% !important;
+        overflow: hidden !important;
+    }
+
+    .gold-sweep-line {
+        max-width: 100% !important;
+        overflow: hidden !important;
+    }
+
+    p[style*="max-width"] {
+        max-width: 100% !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .strip-grid {
+        grid-template-columns: 1fr !important;
+        gap: 10px !important;
+    }
 }
