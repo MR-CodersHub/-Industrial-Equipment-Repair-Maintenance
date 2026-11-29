@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="MachinaCare Industrial Engineering Journal - Peer-reviewed diagnostic methodologies, predictive vibration telemetry, and plant maintenance whitepapers.">
+    <title id="pageTitle">Sub-Harmonic Resonance in High-RPM Turbine Impellers | MachinaCare Journal</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+        <!-- MachinaCare Brand Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <link rel="alternate icon" href="assets/images/favicon.svg">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <!-- ================= SITE HEADER ================= -->
+    <header class="site-header">
+        <div class="topline">
+            <div class="container-fluid px-3 px-xl-5 top-inner">
+                <span><i class="bi bi-telephone"></i> +1 (800) 555-0198</span>
+                <span><i class="bi bi-geo-alt"></i> Heavy Industrial Field Support // On-Site Across North America</span>
+                <span class="top-right">24/7 Rapid Breakdown Dispatch <b>●</b></span>
+            </div>
+        </div>
+        <nav class="navbar navbar-expand-xl">
+            <div class="container-fluid px-3 px-xl-5">
+                <a class="navbar-brand" href="index.html">
+                    <span class="brand-mark"><i class="bi bi-gear-fill"></i></span>
+                    <span class="brand-copy">Machina<span>Care</span><small>INDUSTRIAL SOLUTIONS</small></span>
+                </a>
+                <div class="mobile-header-tools d-flex align-items-center gap-2 me-2 d-xl-none">
+    <button class="tool-btn rtl-pill-btn direction-toggle-btn" title="Switch text direction">
+        <i class="bi bi-translate"></i> <span class="rtl-label">RTL</span>
+    </button>
+    <button class="tool-btn circle-tool theme-toggle-btn" title="Toggle theme">
+        <i class="bi bi-sun"></i>
+    </button>
+</div>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <div class="navbar-nav mx-auto">
+                        <a class="nav-link" href="index.html">Home</a>
+                        <a class="nav-link" href="home-2.html">Home 2</a>
+                        <a class="nav-link" href="about.html">About Us</a>
+                        <a class="nav-link" href="services.html">Services</a>
+                        <a class="nav-link" href="equipment.html">Equipment</a>
+                        <a class="nav-link" href="industries.html">Industries</a>
+                        <a class="nav-link active" href="blog.html">Blog</a>
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </div>
+                <div class="mobile-nav-auth d-xl-none my-3 pt-3 border-top border-secondary border-opacity-25">
+    <div class="d-flex gap-2">
+        <a href="login.html" class="btn btn-outline-warning w-50 py-2 d-flex align-items-center justify-content-center gap-2 font-rajdhani fw-bold">
+            <i class="bi bi-box-arrow-in-right"></i> Login
+        </a>
+        <a href="signup.html" class="btn btn-warning text-dark fw-bold w-50 py-2 d-flex align-items-center justify-content-center gap-2 font-rajdhani">
+            <i class="bi bi-person-plus"></i> Sign Up
+        </a>
+    </div>
+</div>
+                    <div class="nav-tools">
+                        <button class="tool-btn rtl-pill-btn" id="directionToggle" title="Switch text direction">
+                            <i class="bi bi-translate"></i> <span class="rtl-label">RTL</span>
+                        </button>
+                        <button class="tool-btn circle-tool" id="themeToggle" title="Toggle theme">
+                            <i class="bi bi-sun"></i>
+                        </button>
+                        <div class="dropdown">
+                            <button class="tool-btn circle-tool" data-bs-toggle="dropdown" aria-expanded="false" title="Account">
+                                <i class="bi bi-person"></i>
+                            </button>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li><a class="dropdown-item" href="login.html"><i class="bi bi-box-arrow-in-right"></i> Login</a></li>
+                                <li><a class="dropdown-item" href="signup.html"><i class="bi bi-person-plus"></i> Sign Up</a></li>
+                            </ul>
+                        </div>
+                        <a class="btn btn-accent nav-pill-btn d-none d-sm-inline-flex" href="contact.html">
+                            Request a Service <i class="bi bi-arrow-up-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Reading Progress Bar -->
+    <div class="article-reading-progress">
+        <div class="reading-progress-fill" id="readingProgress"></div>
+    </div>
+
+    <main class="article-detail-page">
+        <!-- ================= 01. ARTICLE HERO ================= -->
+        <section class="article-hero-section position-relative d-flex align-items-end" id="articleHero">
+            <div class="article-hero-scrim"></div>
+            <div class="article-hero-grid-overlay"></div>
+            <div class="container position-relative z-3 pb-5">
+                <!-- Breadcrumb -->
+                <div class="article-breadcrumb mb-3">
+                    <a href="index.html">HOME</a>
+                    <span>/</span>
+                    <a href="blog.html">ENGINEERING JOURNAL</a>
+                    <span>/</span>
+                    <span id="articleBreadcrumbCat">PREDICTIVE MAINTENANCE</span>
+                </div>
+
+                <!-- Category Tag & Reading Time -->
+                <div class="d-flex align-items-center gap-3 flex-wrap mb-3">
+                    <span class="detail-category-badge" id="articleCategoryBadge">PREDICTIVE MAINTENANCE</span>
+                    <span class="detail-issue-badge"><i class="bi bi-journal-text text-yellow"></i> JOURNAL ISSUE 04</span>
+                    <span class="detail-meta-pill" id="articleReadTime"><i class="bi bi-clock"></i> 12 MIN READ</span>
+                </div>
+
+                <!-- Article Headline -->
+                <h1 class="article-hero-title mb-3" id="articleTitle">
+                    Sub-Harmonic Resonance in High-RPM Turbine Impellers:<br>
+                    <span class="text-yellow title-yellow-italic" id="articleHighlight">Micro-Crack Detection</span>
+                </h1>
+
+                <!-- Subtitle / Executive Summary Intro -->
+                <p class="article-hero-lead text-silver mb-4" id="articleLead">
+                    How multi-channel FFT accelerometry and strobe laser phase alignment intercepted a 0.042mm eccentric rotor shaft deflection across an 8,400 RPM turbine line, eliminating an estimated $3.2M unplanned plant shutdown.
+                </p>
+
+                <!-- Publication Meta -->
+                <div class="article-meta-row d-flex align-items-center gap-4 flex-wrap text-silver small">
+                    <span id="articleDate"><i class="bi bi-calendar3 text-yellow"></i> Published: November 24, 2026</span>
+                    <span>&bull;</span>
+                    <span id="articleAuthorMeta"><i class="bi bi-person-badge text-yellow"></i> Author: Dr. Marcus Vance</span>
+                    <span>&bull;</span>
+                    <span><i class="bi bi-patch-check text-yellow"></i> ISO 9001:2015 Peer-Reviewed Protocol</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 02. AUTHOR & SHARE BAR ================= -->
+        <section class="article-author-bar py-3 border-bottom border-secondary border-opacity-25 position-relative">
+            <div class="container d-flex align-items-center justify-content-between flex-wrap gap-3">
+                <!-- Author Bio Box -->
+                <div class="d-flex align-items-center gap-3">
+                    <img id="authorAvatar" src="assets/images/team-marcus-vance.jpg"
+                         onerror="this.onerror=null; this.src='assets/images/hero-engineer.jpg';"
+                         alt="Author Headshot"
+                         width="50" height="50"
+                         class="author-bar-avatar rounded-circle">
+                    <div>
+                        <strong class="author-bar-name d-block" id="authorName">Dr. Marcus Vance</strong>
+                        <small class="author-bar-role text-silver" id="authorRole">Chief Reliability Engineer &bull; 24 Yrs Heavy Fieldwork</small>
+                    </div>
+                </div>
+
+                <!-- Action & Social Share -->
+                <div class="article-share-tools d-flex align-items-center gap-2">
+                    <span class="share-label text-silver small me-2 d-none d-sm-inline">SHARE BRIEFING:</span>
+                    <a href="https://www.linkedin.com/" target="_blank" class="share-btn" title="Share on LinkedIn"><i class="bi bi-linkedin"></i></a>
+                    <a href="https://twitter.com/intent/tweet" target="_blank" class="share-btn" title="Share on X"><i class="bi bi-twitter-x"></i></a>
+                    <a href="https://www.facebook.com/" target="_blank" class="share-btn" title="Share on Facebook"><i class="bi bi-facebook"></i></a>
+                    <button class="share-btn" id="copyArticleLinkBtn" title="Copy Article URL">
+                        <i class="bi bi-link-45deg"></i>
+                    </button>
+                    <button class="share-btn" onclick="window.print()" title="Print / Save PDF">
+                        <i class="bi bi-printer"></i>
+                    </button>
+                    <span id="copyFeedback" class="badge bg-warning text-dark d-none">Link Copied!</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 03. MAIN ARTICLE LAYOUT ================= -->
+        <section class="section-pad article-body-section position-relative">
+            <div class="container">
+                <div class="row g-5">
+                    <!-- Left: Article Technical Narrative (8 Columns) -->
+                    <div class="col-lg-8">
+                        <article class="article-main-content">
+                            <!-- Executive Abstract Callout -->
+                            <div class="article-abstract-card p-4 rounded-4 mb-5" id="executiveSummary">
+                                <div class="abstract-badge mb-2"><i class="bi bi-cpu-fill text-yellow"></i> EXECUTIVE ENGINEERING ABSTRACT</div>
+                                <p class="lead-abstract mb-0" id="articleOpening">
+                                    Industrial equipment rarely fails without warning. In many cases, small changes in vibration, temperature, lubrication or operating performance appear long before a major breakdown occurs. This technical briefing documents the in-situ diagnostic methodology used to isolate eccentric shaft runout and restore sub-micron rotational balance.
+                                </p>
+                            </div>
+
+                            <!-- Asset Spec HUD Banner -->
+                            <div class="article-asset-hud p-3 rounded-3 mb-5 d-flex align-items-center justify-content-between flex-wrap gap-3">
+                                <div>
+                                    <small class="text-silver d-block">MONITORED ASSET CLASS</small>
+                                    <strong class="text-yellow" id="specMachine">1.2 GW Multi-Stage Steam Turbine</strong>
+                                </div>
+                                <div>
+                                    <small class="text-silver d-block">OPERATING SPEED</small>
+                                    <strong class="text-white" id="specSpeed">8,400 RPM</strong>
+                                </div>
+                                <div>
+                                    <small class="text-silver d-block">BALANCE STANDARD</small>
+                                    <strong class="text-white" id="specBalance">ISO 1940 Grade 1.0</strong>
+                                </div>
+                                <div>
+                                    <small class="text-silver d-block">TARGET TOLERANCE</small>
+                                    <strong class="text-yellow" id="specTolerance">&plusmn; 0.0018 mm</strong>
+                                </div>
+                            </div>
+
+                            <!-- Section 1: Failure Mechanism & Telemetry Diagnostics -->
+                            <div class="article-content-block mb-5" id="diagnostics">
+                                <div class="section-sub-eyebrow text-yellow mb-2">01 // TELEMETRY DIAGNOSTICS</div>
+                                <h2 class="article-sub-heading mb-4" id="section1Title">
+                                    Spectral Harmonics &amp; Micro-Crack Dynamics
+                                </h2>
+                                <div class="article-paragraphs" id="section1Content">
+                                    <p>
+                                        During continuous baselining of the primary high-pressure turbine stage, triaxial piezoelectric accelerometers detected an atypical sub-harmonic peak at 0.43X running speed. Unlike conventional mass unbalance which manifests purely at 1X rotational frequency, sub-harmonic resonance accompanied by 2X and 3X sidebands strongly correlates with rotor blade root micro-cracking and bearing oil-film whirl.
+                                    </p>
+                                    <p>
+                                        Operating at 8,400 RPM, centrifugal force generates radial stresses exceeding 240 MPa across blade retention roots. When micro-fretting occurs at the dovetail blade interface, the natural frequency of the assembly drops, migrating into synchronization with the sub-harmonic excitation frequency.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Technical Formula / Standard Callout Box -->
+                            <div class="article-technical-note p-4 rounded-4 mb-5" id="technicalNote">
+                                <div class="d-flex align-items-center gap-2 mb-2 text-yellow font-rajdhani fw-bold">
+                                    <i class="bi bi-file-earmark-ruled fs-5"></i>
+                                    <span id="noteTitle">ISO 10816-3 Vibration Severity Criterion</span>
+                                </div>
+                                <p class="mb-0 text-white" id="noteText">
+                                    Turbine bearing housing velocity reached 4.8 mm/s RMS (Zone C Alert). Field dynamic multi-plane correction re-established operational baseline at 0.38 mm/s RMS (Zone A - As-New Factory Specification).
+                                </p>
+                            </div>
+
+                            <!-- Mid-Article Visual Diagram -->
+                            <div class="article-diagram-card rounded-4 overflow-hidden mb-5">
+                                <img id="articleSecondaryImg" src="assets/images/hero-equipment-bg.jpg"
+                                     onerror="this.onerror=null; this.src='assets/images/hero-equipment-showcase.jpg';"
+                                     alt="Turbine Impeller Telemetry"
+                                     class="w-100 article-diagram-img">
+                                <div class="diagram-caption p-3 d-flex align-items-center justify-content-between flex-wrap gap-2">
+                                    <span class="small text-silver" id="diagramCaption">FIG 1.4: Real-time triaxial FFT accelerometer sensor array mapped across high-pressure turbine casing.</span>
+                                    <span class="badge bg-warning text-dark font-rajdhani">METROLOGY LOG: PASS 100%</span>
+                                </div>
+                            </div>
+
+                            <!-- Section 2: Step-by-Step Engineering Intervention Protocol -->
+                            <div class="article-content-block mb-5" id="protocol">
+                                <div class="section-sub-eyebrow text-yellow mb-2">02 // FIELD RESTORATION PROTOCOL</div>
+                                <h2 class="article-sub-heading mb-4" id="section2Title">
+                                    Field Restoration Protocol: 3-Phase Metrology Procedure
+                                </h2>
+                                <p class="text-silver mb-4">
+                                    To eliminate vibration without uncoupling the turbine generator set or extracting the 14-ton rotor from its casing, our mobile engineering triage team executed a precision non-destructive balancing protocol:
+                                </p>
+
+                                <div class="article-process-steps d-flex flex-column gap-3" id="articleStepsContainer">
+                                    <div class="process-step-item p-3 rounded-3 d-flex align-items-start gap-3">
+                                        <span class="step-badge-num">01</span>
+                                        <div>
+                                            <strong class="d-block text-white mb-1">Baseline Spectral Demodulation</strong>
+                                            <p class="text-silver small mb-0">Deploying 16-channel simultaneous FFT analyzer to capture acoustic emission signatures and shaft centerline orbit plots.</p>
+                                        </div>
+                                    </div>
+                                    <div class="process-step-item p-3 rounded-3 d-flex align-items-start gap-3">
+                                        <span class="step-badge-num">02</span>
+                                        <div>
+                                            <strong class="d-block text-white mb-1">In-Situ Multi-Plane Dynamic Balancing</strong>
+                                            <p class="text-silver small mb-0">Applying calibrated trial weights at 120° polar coordinates without outer casing teardown, compensating for dynamic blade thermal distortion.</p>
+                                        </div>
+                                    </div>
+                                    <div class="process-step-item p-3 rounded-3 d-flex align-items-start gap-3">
+                                        <span class="step-badge-num">03</span>
+                                        <div>
+                                            <strong class="d-block text-white mb-1">Continuous 72-Hour Burn-In Telemetry</strong>
+                                            <p class="text-silver small mb-0">Logging vibrational harmonics under full 100% steam generation load to confirm zero harmonic recurrence and stable thermal equilibrium.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Key Engineering Takeaways -->
+                            <div class="article-takeaways-card p-4 rounded-4 mb-5" id="takeaways">
+                                <h4 class="takeaway-card-title text-yellow mb-3">
+                                    <i class="bi bi-shield-check"></i> Key Engineering Findings &amp; ROI
+                                </h4>
+                                <ul class="takeaway-list mb-0" id="articleTakeawaysList">
+                                    <li><i class="bi bi-check2-circle text-yellow"></i> Acoustic high-frequency sidebands provide up to 600 hours of advance warning prior to thermal runaway.</li>
+                                    <li><i class="bi bi-check2-circle text-yellow"></i> In-situ dynamic balancing eliminated the need for full turbine casing extraction, avoiding $3.2M in downtime.</li>
+                                    <li><i class="bi bi-check2-circle text-yellow"></i> Rotor eccentricity restored to ±0.0018mm, exceeding OEM baseline specifications.</li>
+                                </ul>
+                            </div>
+
+                            <!-- Article Tag Cloud -->
+                            <div class="article-tags-wrapper pt-4 border-top border-secondary border-opacity-25 d-flex align-items-center gap-2 flex-wrap mb-5">
+                                <span class="tag-label text-silver small me-2"><i class="bi bi-tags text-yellow"></i> CLASSIFICATIONS:</span>
+                                <div class="d-flex align-items-center gap-2 flex-wrap" id="articleTagsContainer">
+                                    <span class="article-tag">TURBINE BLADES</span>
+                                    <span class="article-tag">FFT VIBRATION</span>
+                                    <span class="article-tag">ISO 10816-3</span>
+                                    <span class="article-tag">DYNAMIC BALANCING</span>
+                                    <span class="article-tag">STEAM ENERGY</span>
+                                </div>
+                            </div>
+
+                            <!-- Article Prev / Next Navigation -->
+                            <div class="article-prev-next-nav p-4 rounded-4 d-flex justify-content-between align-items-center flex-wrap gap-3">
+                                <a href="blog.html" class="btn btn-outline-light nav-pill-btn btn-sm">
+                                    <i class="bi bi-arrow-left"></i> Return to Journal Index
+                                </a>
+                                <a href="blog-detail.html?post=robotic-backlash" class="btn btn-accent nav-pill-btn btn-sm" id="nextArticleBtn">
+                                    Next Technical Briefing <i class="bi bi-arrow-right"></i>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Right: Sticky Technical Sidebar (4 Columns) -->
+                    <div class="col-lg-4">
+                        <aside class="article-sticky-sidebar">
+                            <!-- Sidebar Box 1: Table of Contents -->
+                            <div class="sidebar-box p-4 rounded-4 mb-4">
+                                <h5 class="sidebar-title mb-3"><i class="bi bi-list-nested text-yellow"></i> IN THIS BRIEFING</h5>
+                                <ul class="sidebar-toc-links list-unstyled mb-0">
+                                    <li><a href="#executiveSummary" class="toc-link active"><i class="bi bi-chevron-right"></i> Executive Engineering Abstract</a></li>
+                                    <li><a href="#diagnostics" class="toc-link"><i class="bi bi-chevron-right"></i> Telemetry &amp; Spectral Harmonics</a></li>
+                                    <li><a href="#technicalNote" class="toc-link"><i class="bi bi-chevron-right"></i> ISO Severity Criterion &amp; Formulas</a></li>
+                                    <li><a href="#protocol" class="toc-link"><i class="bi bi-chevron-right"></i> 3-Phase Restoration Protocol</a></li>
+                                    <li><a href="#takeaways" class="toc-link"><i class="bi bi-chevron-right"></i> Key Findings &amp; ROI Impact</a></li>
+                                </ul>
+                            </div>
+
+                            <!-- Sidebar Box 2: Quick Jump to Other Briefings -->
+                            <div class="sidebar-box p-4 rounded-4 mb-4">
+                                <h5 class="sidebar-title mb-3"><i class="bi bi-journals text-yellow"></i> ISSUE 04 PAPERS</h5>
+                                <ul class="sidebar-articles-quicknav list-unstyled mb-0 d-flex flex-column gap-2" id="sidebarArticlesNav">
+                                    <!-- Dynamic items populated by JS -->
+                                </ul>
+                            </div>
+
+                            <!-- Sidebar Box 3: Emergency Field Engineering Hotline -->
+                            <div class="sidebar-box sidebar-cta-box p-4 rounded-4 text-center">
+                                <div class="hotline-icon-circle mx-auto mb-3">
+                                    <i class="bi bi-headset text-yellow fs-3"></i>
+                                </div>
+                                <h5 class="text-white mb-2">Need In-Situ Mechanical Support?</h5>
+                                <p class="text-silver small mb-3">Our certified field engineers deploy with portable balancing rigs within 45 minutes across primary plants.</p>
+                                <a href="tel:18005550198" class="btn btn-outline-warning w-100 fw-bold py-2 mb-2">
+                                    <i class="bi bi-telephone-fill"></i> +1 (800) 555-0198
+                                </a>
+                                <a href="contact.html" class="btn btn-accent w-100 fw-bold py-2">
+                                    Request Diagnostic Triage <i class="bi bi-arrow-up-right"></i>
+                                </a>
+                            </div>
+                        </aside>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 04. RELATED TECHNICAL BRIEFINGS ================= -->
+        <section class="section-pad related-briefings-section position-relative" id="relatedBriefings">
+            <div class="container">
+                <div class="section-head d-flex justify-content-between align-items-end flex-wrap gap-3 mb-5">
+                    <div>
+                        <div class="eyebrow"><span></span> PEER BRIEFINGS</div>
+                        <h2>Related Technical <em>Publications.</em></h2>
+                    </div>
+                    <a href="blog.html" class="text-yellow fw-bold text-decoration-none">
+                        View Complete Journal <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="row g-4" id="relatedArticlesContainer">
+                    <!-- Populated dynamically via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 05. FINAL AUDIT CTA ================= -->
+        <section class="article-final-cta position-relative d-flex align-items-center">
+            <div class="article-cta-scrim"></div>
+            <div class="container position-relative z-3 text-center">
+                <div class="cta-amber-line mx-auto mb-4"></div>
+                <div class="eyebrow justify-content-center text-yellow mb-3">
+                    <span></span> CONTINUOUS MECHANICAL ENDURANCE <span></span>
+                </div>
+                <h2 class="article-cta-headline text-white mb-3">
+                    Protect Your Plant From<br>
+                    <span class="text-yellow title-yellow-italic">Unscheduled Outages.</span>
+                </h2>
+                <p class="article-cta-lead text-silver mx-auto mb-4" style="max-width: 620px;">
+                    Connect directly with our chief reliability engineering desk to audit baseline vibration, inspect high-tonnage hydraulics, or schedule in-situ spindle refurbishments.
+                </p>
+                <div class="d-flex align-items-center justify-content-center gap-3 flex-wrap">
+                    <a class="btn btn-accent nav-pill-btn" href="contact.html">
+                        Schedule an On-Site Audit <i class="bi bi-arrow-up-right"></i>
+                    </a>
+                    <a class="btn btn-outline-light nav-pill-btn" href="equipment.html">
+                        Browse Equipment Fleet <i class="bi bi-gear"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= SITE FOOTER ================= -->
+        <!-- ================= FOOTER ================= -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-main">
+                <!-- Brand Column -->
+                <div class="footer-brand">
+                    <a class="navbar-brand" href="index.html">
+                        <span class="brand-mark"><i class="bi bi-gear-wide-connected"></i></span>
+                        <span class="brand-copy">Machina<span>Care</span><small>INDUSTRIAL SOLUTIONS</small></span>
+                    </a>
+                    <p>Keeping heavy industry moving through dependable maintenance, precision mechanical overhauls, and 24/7 technical field engineering.</p>
+                    <div class="socials">
+                        <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- Column 1: Explore (All 8 Navlinks) -->
+                <div>
+                    <h6>Explore</h6>
+                    <a href="index.html">Home</a>
+                    <a href="home-2.html">Home 2</a>
+                    <a href="about.html">About Us</a>
+                    <a href="services.html">Services</a>
+                    <a href="equipment.html">Equipment</a>
+                    <a href="industries.html">Industries</a>
+                    <a href="blog.html">Engineering Journal</a>
+                    <a href="contact.html">Contact Us</a>
+                </div>
+
+                <!-- Column 2: Capabilities -->
+                <div>
+                    <h6>Capabilities</h6>
+                    <a href="service-detail.html?service=overhaul">Spindle Overhaul</a>
+                    <a href="service-detail.html?service=vibration">Predictive Vibration</a>
+                    <a href="service-detail.html?service=breakdown">Breakdown Triage</a>
+                    <a href="service-detail.html?service=commissioning">Laser Commissioning</a>
+                    <a href="equipment.html">Metrology Center</a>
+                </div>
+
+                <!-- Column 3: Support & Legal -->
+                <div>
+                    <h6>Support &amp; Legal</h6>
+                    <a href="faq.html">Technical FAQs</a>
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms &amp; Conditions</a>
+                    <a href="login.html">Client Service Portal</a>
+                    <a href="tel:18005550198" class="text-warning"><i class="bi bi-telephone-fill"></i> 24/7 Hotline</a>
+                </div>
+
+                <!-- Column 4: Emergency Dispatch -->
+                <div>
+                    <h6>Emergency Contact</h6>
+                    <p><i class="bi bi-telephone"></i> +1 (800) 555-0198</p>
+                    <p><i class="bi bi-envelope"></i> dispatch@machinacare.com</p>
+                    <p><i class="bi bi-clock"></i> 24/7 Rapid Response Desk</p>
+                    <a class="footer-cta" href="contact.html#enquiry">Talk to an Engineer <i class="bi bi-arrow-up-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <span>&copy; 2026 MachinaCare Industrial Solutions. All rights reserved.</span>
+                <div class="footer-legal-links">
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <span class="mx-2 text-secondary">&bull;</span>
+                    <a href="terms.html">Terms &amp; Conditions</a>
+                    <span class="mx-2 text-secondary">&bull;</span>
+                    <a href="faq.html">FAQs</a>
+                </div>
+                <span>Built for uptime. Driven by precision.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/motion@latest/dist/motion.js"></script>
+    <script src="assets/js/main.js"></script>
+
+    <!-- Dynamic Router & Article Hydration Engine -->
+    <script>
+        const articlesData = {
+            'turbine-resonance': {
+                slug: 'turbine-resonance',
+                category: 'PREDICTIVE MAINTENANCE',
+                title: 'Sub-Harmonic Resonance in High-RPM Turbine Impellers',
+                highlight: 'Micro-Crack Detection',
+                lead: 'How multi-channel FFT accelerometry and strobe laser phase alignment intercepted a 0.042mm eccentric rotor shaft deflection across an 8,400 RPM turbine line, eliminating an estimated $3.2M unplanned plant shutdown.',
+                date: 'November 24, 2026',
+                readTime: '12 MIN READ',
+                author: 'Dr. Marcus Vance',
+                role: 'Chief Reliability Engineer & Guild Fellow',
+                avatar: 'assets/images/team-marcus-vance.jpg',
+                heroImg: 'assets/images/sector-energy-power.jpg',
+                secondaryImg: 'assets/images/hero-equipment-bg.jpg',
+                diagramCaption: 'FIG 1.4: Real-time triaxial FFT accelerometer sensor array mapped across high-pressure turbine casing.',
+                specMachine: '1.2 GW Multi-Stage Steam Turbine',
+                specSpeed: '8,400 RPM',
+                specBalance: 'ISO 1940 Grade 1.0',
+                specTolerance: '± 0.0018 mm',
+                abstract: 'Industrial equipment rarely fails without warning. In many cases, small changes in vibration, temperature, lubrication or operating performance appear long before a major breakdown occurs. This technical briefing documents the in-situ diagnostic methodology used to isolate eccentric shaft runout and restore sub-micron rotational balance.',
+                section1Title: 'Spectral Harmonics & Micro-Crack Dynamics',
+                section1Content: '<p>During continuous baselining of the primary high-pressure turbine stage, triaxial piezoelectric accelerometers detected an atypical sub-harmonic peak at 0.43X running speed. Unlike conventional mass unbalance which manifests purely at 1X rotational frequency, sub-harmonic resonance accompanied by 2X and 3X sidebands strongly correlates with rotor blade root micro-cracking and bearing oil-film whirl.</p><p>Operating at 8,400 RPM, centrifugal force generates radial stresses exceeding 240 MPa across blade retention roots. When micro-fretting occurs at the dovetail blade interface, the natural frequency of the assembly drops, migrating into synchronization with the sub-harmonic excitation frequency.</p>',
+                noteTitle: 'ISO 10816-3 Vibration Severity Criterion',
+                noteText: 'Turbine bearing housing velocity reached 4.8 mm/s RMS (Zone C Alert). Field dynamic multi-plane correction re-established operational baseline at 0.38 mm/s RMS (Zone A - As-New Factory Specification).',
+                section2Title: 'Field Restoration Protocol: 3-Phase Metrology Procedure',
+                steps: [
+                    { num: '01', title: 'Baseline Spectral Demodulation', desc: 'Deploying 16-channel simultaneous FFT analyzer to capture acoustic emission signatures and shaft centerline orbit plots.' },
+                    { num: '02', title: 'In-Situ Multi-Plane Dynamic Balancing', desc: 'Applying calibrated trial weights at 120° polar coordinates without outer casing teardown, compensating for dynamic blade thermal distortion.' },
+                    { num: '03', title: 'Continuous 72-Hour Burn-In Telemetry', desc: 'Logging vibrational harmonics under full 100% steam generation load to confirm zero harmonic recurrence and stable thermal equilibrium.' }
+                ],
+                takeaways: [
+                    'Acoustic high-frequency sidebands provide up to 600 hours of advance warning prior to thermal runaway.',
+                    'In-situ dynamic balancing eliminated the need for full turbine casing extraction, avoiding $3.2M in downtime.',
+                    'Rotor eccentricity restored to ±0.0018mm, exceeding OEM baseline specifications.'
+                ],
+                tags: ['TURBINE BLADES', 'FFT VIBRATION', 'ISO 10816-3', 'DYNAMIC BALANCING', 'STEAM ENERGY'],
+                nextSlug: 'robotic-backlash'
+            },
+            'robotic-backlash': {
+                slug: 'robotic-backlash',
+                category: 'INDUSTRIAL AUTOMATION',
+                title: 'Harmonic Reducer Backlash Mitigation',
+                highlight: '6-Axis Robotic Weld Cells',
+                lead: 'Comparative review of cyclic gear telemetry logs across 120 assembly line robots, demonstrating how automated micro-lubrication frequency reduction prevents zero-backlash spline wear under heavy torque reversal.',
+                date: 'November 22, 2026',
+                readTime: '8 MIN READ',
+                author: 'David Chen',
+                role: 'Lead Mechatronics Specialist & Automation Guild',
+                avatar: 'assets/images/team-david-chen.jpg',
+                heroImg: 'assets/images/sector-automotive-robotics.jpg',
+                secondaryImg: 'assets/images/hero-equipment-showcase.jpg',
+                diagramCaption: 'FIG 2.1: Optical laser tracker coordinate measurement mapping flexspline wear across J4 and J5 robot wrist axes.',
+                specMachine: 'Fanuc & KUKA 6-Axis Spot-Welding Rigs',
+                specSpeed: '45 Cyc/Min Reversal',
+                specBalance: 'Backlash < 0.5 Arcmin',
+                specTolerance: '± 0.02 mm Repeatability',
+                abstract: 'High-reversal automotive body assembly lines subject robotic joints to violent inertia spikes. This study details how mechanical spline deformation is detected via servo motor torque signatures and mitigated without replacing costly gearheads.',
+                section1Title: 'Strain Wave Spline Tooth-Profile Deformation',
+                section1Content: '<p>In high-speed automotive body-in-white transfer lines, 6-axis articulated robots undergo rapid directional reversals up to 45 times per minute. Over 6,000 duty hours, dynamic inertia induces micro-fatigue on the flexible elliptical spline teeth, increasing torsional backlash from 0.05 arcmin to an unacceptable 1.8 arcmin.</p><p>This lost motion translates directly to welding gun positional drift, producing improper weld nugget penetration and triggering automated vision inspection rejections on automotive production lines.</p>',
+                noteTitle: 'Dynamic Backlash Quantification Formula',
+                noteText: 'Angular lost motion θ_B = θ_motor - θ_output / Gear_Ratio. Exceeding 1.0 arcmin produces severe spot-weld flange misalignment and robot axis thermal fault trips.',
+                section2Title: 'Engineering Intervention & Backlash Compensation',
+                steps: [
+                    { num: '01', title: 'High-Resolution Optical Encoder Mapping', desc: 'Isolating joint-by-joint kinematic deviation using external laser tracker coordinate measurements during loaded paths.' },
+                    { num: '02', title: 'Precision Flexspline Re-Greasing & Preload Shimming', desc: 'Replacing degraded molybdenum disulfide lubricant with fluorinated synthetic grease and adjusting wave generator axial clearance.' },
+                    { num: '03', title: 'PLC Servo Feedforward Tuning', desc: 'Updating motor driver torque feedforward algorithms to soften directional transition impact without sacrificing overall line cycle speed.' }
+                ],
+                takeaways: [
+                    'Proactive spline lubrication audits extend robotic joint lifespan by 3.4x.',
+                    'Backlash compensation restores spot-welding repeatability to ±0.02mm.',
+                    'Saved an estimated $420k in emergency gearhead replacement costs.'
+                ],
+                tags: ['ROBOTICS', 'HARMONIC DRIVE', 'AUTOMOTIVE TIER-1', 'BACKLASH MITIGATION', 'SERVO CONTROL'],
+                nextSlug: 'cavitation-valves'
+            },
+            'cavitation-valves': {
+                slug: 'cavitation-valves',
+                category: 'HYDRAULIC SYSTEMS',
+                title: 'Cavitation Erosion in 350-Bar Manifolds',
+                highlight: 'Diagnostic Protocols',
+                lead: 'Analyzing acoustic bubble collapse signatures and hydraulic fluid de-aeration protocols in continuous 350-bar mining and aggregate stamping presses.',
+                date: 'November 18, 2026',
+                readTime: '5 MIN READ',
+                author: 'Arthur Pendelton, PE',
+                role: 'Senior Heavy Hydraulics Auditor',
+                avatar: 'assets/images/team-arthur-pendelton.jpg',
+                heroImg: 'assets/images/sector-construction-mining.jpg',
+                secondaryImg: 'assets/images/hero-equipment-bg.jpg',
+                diagramCaption: 'FIG 3.2: High-frequency ultrasound pulse sensor array tracking localized fluid cavitation collapse in valve galleries.',
+                specMachine: '350-Bar Multi-Station Hydraulic Press',
+                specSpeed: '650 L/min Flow Rate',
+                specBalance: 'Delta P < 12 Bar Loss',
+                specTolerance: 'Spool Lap: ±0.003mm',
+                abstract: 'High-velocity hydraulic oil passing through restricted proportional valve spools experiences drastic localized pressure drops. When static pressure drops below vapor pressure, explosive micro-jet collapse causes severe erosion and hydraulic drift.',
+                section1Title: 'Micro-Jet Impact Mechanics & Spool Pitting',
+                section1Content: '<p>When high-pressure hydraulic fluid accelerates across narrow proportional valve metering orifices, localized static pressure plunges below fluid vapor pressure, generating microscopic vapor cavities. As fluid decelerates downstream, these bubbles implode violently at localized pressures exceeding 1,000 MPa, creating micro-jets that excavate hardened steel spools.</p><p>This erosion compromises proportional valve sealing lands, resulting in internal leakage, erratic actuator creep, and severe hydraulic fluid overheating.</p>',
+                noteTitle: 'Acoustic Cavitation Detection Index',
+                noteText: 'High-frequency acoustic emission probes mounted directly to valve manifolds measure ultrasound pulses in the 100 kHz - 1 MHz band, differentiating aeration noise from destructive cavitation shockwaves.',
+                section2Title: 'Remediation & Manifold Geometry Re-Honing',
+                steps: [
+                    { num: '01', title: 'Ultrasound Ultrasonic Flow Logging', desc: 'Pinpointing exact metering edges undergoing localized sonic velocity transitions.' },
+                    { num: '02', title: 'Orifice Radius Modification & Spool Re-Lapping', desc: 'CNC diamond re-honing to introduce multi-stage pressure drops, reducing velocity gradients.' },
+                    { num: '03', title: 'Reservoir Micro-Bubble Degassing', desc: 'Installing vacuum membrane de-aerators in the main hydraulic power unit to maintain dissolved air below 2% volume.' }
+                ],
+                takeaways: [
+                    'Multi-stage orifice redesign eliminated micro-cavitation pitting completely.',
+                    'Hydraulic fluid operating temperature stabilized from 78°C down to optimal 52°C.',
+                    'Proportional valve service life increased from 1,800 hours to over 9,000 hours.'
+                ],
+                tags: ['HYDRAULICS', 'PROPORTIONAL VALVES', 'CAVITATION', 'MINING PRESSES', 'FLUID POWER'],
+                nextSlug: 'cryogenic-spindle'
+            },
+            'cryogenic-spindle': {
+                slug: 'cryogenic-spindle',
+                category: 'PRECISION ENGINEERING',
+                title: 'Cryogenic Spindle Shrink-Fitting',
+                highlight: 'Restoring Sub-2 Micron Runout',
+                lead: 'Step-by-step thermal sleeve contraction procedures for heavy 5-axis CNC machining centers, avoiding induction heating distortion and preserving ABEC-9 bearing geometries.',
+                date: 'November 12, 2026',
+                readTime: '7 MIN READ',
+                author: 'Elena Rostova, PE',
+                role: 'Head of Predictive Vibration & Metrology',
+                avatar: 'assets/images/team-elena-rostova.jpg',
+                heroImg: 'assets/images/hero-equipment-showcase.jpg',
+                secondaryImg: 'assets/images/sector-automotive-robotics.jpg',
+                diagramCaption: 'FIG 4.1: Cleanroom optical runout measurement setup on HSK-A63 motorized spindle core.',
+                specMachine: 'HSK-A63 18,000 RPM Motorized Spindle',
+                specSpeed: '18,000 RPM',
+                specBalance: 'ISO 1940 Grade 0.4',
+                specTolerance: '< 0.0015 mm Runout',
+                abstract: 'Traditional torch or high-heat induction methods during spindle bearing replacement frequently distort precision ground journals. This article outlines the cryogenic liquid nitrogen contraction method used to achieve zero-force assembly.',
+                section1Title: 'Thermal Stress Pitfalls in Spindle Rebuilding',
+                section1Content: '<p>Traditional torch or aggressive induction heating of bearing inner rings frequently causes localized structural metallographic phase transitions and thermal distortion. In ultra-precision spindles requiring sub-micron concentricity, even 0.003mm of out-of-roundness reduces bearing operational life by 60% and causes catastrophic tool chatter.</p><p>By contrast, cryogenic contraction of the spindle shaft allows bearings to seat under ambient temperatures without radial strain or thermal shock.</p>',
+                noteTitle: 'Contraction & Expansion Tolerance Limit',
+                noteText: 'Liquid nitrogen submersion (-196°C) contracts the spindle journal by exactly 0.018mm without stress, allowing zero-force insertion into housing with 0.0000mm galling.',
+                section2Title: 'Step-by-Step Cleanroom Assembly Protocol',
+                steps: [
+                    { num: '01', title: 'Controlled Cryogenic Immersion', desc: 'Journal core cooled uniformly in liquid nitrogen vapors within a Class 10,000 cleanroom cell.' },
+                    { num: '02', title: 'Zero-Force Gravitational Seating', desc: 'Bearings glide effortlessly onto seats with zero axial press force, protecting ceramic balls from brinelling.' },
+                    { num: '03', title: 'Laser Optical Concentricity Verification', desc: 'Verifying runout on taper cone using dual-beam non-contact capacitance sensors before grease burn-in.' }
+                ],
+                takeaways: [
+                    'Cryogenic assembly guarantees zero residual mechanical pressing stress.',
+                    'Final dynamic spindle taper runout verified at 0.0012mm (exceeding OEM spec).',
+                    'Acoustic noise level at 18,000 RPM decreased by 8.5 dBA.'
+                ],
+                tags: ['CNC SPINDLES', 'CRYOGENIC ASSEMBLY', 'RUNOUT CALIBRATION', 'ABEC-9', 'AEROSPACE MACHINING'],
+                nextSlug: 'laser-interferometer'
+            },
+            'laser-interferometer': {
+                slug: 'laser-interferometer',
+                category: 'MACHINERY OVERHAUL',
+                title: 'Laser Pitch & Yaw Calibration',
+                highlight: '12-Meter Machine Beds',
+                lead: 'Correcting cumulative Abbe error and dynamic foundation thermal distortion on heavy gantry milling frames across long travel axes.',
+                date: 'November 05, 2026',
+                readTime: '10 MIN READ',
+                author: 'Dr. Marcus Vance',
+                role: 'Chief Reliability Engineer',
+                avatar: 'assets/images/team-marcus-vance.jpg',
+                heroImg: 'assets/images/hero-equipment-bg.jpg',
+                secondaryImg: 'assets/images/home2-hero-bg.jpg',
+                diagramCaption: 'FIG 5.3: Dual-axis laser interferometer tracking linear displacement and pitch deflection across a 12-meter gantry rail.',
+                specMachine: '12-Meter Aerospace Gantry Milling Machine',
+                specSpeed: '40 m/min Rapid Traverse',
+                specBalance: 'Abbe Error Nullified',
+                specTolerance: '± 0.004 mm / 12 Meters',
+                abstract: 'Long machine beds expand, sag, and twist under shifting ambient temperatures and concrete foundation settlement. This whitepaper explains how laser interferometry paired with precision hand scraping eliminates positional drift.',
+                section1Title: 'Geometric Distortion in Long-Bed Industrial Gantries',
+                section1Content: '<p>Large machine beds over 10 meters in length expand, sag, and twist under shifting seasonal ambient temperatures and foundation concrete settlement. This manifests as cumulative Abbe errors, resulting in part geometry rejections on aerospace wing spars and heavy turbine housings.</p><p>Traditional optical transit levels lack the resolution to detect pitch and yaw deviations under 0.01mm across long axes.</p>',
+                noteTitle: 'Laser Interferometer Precision Formula',
+                noteText: 'Environmental compensation sensors continuously compute air refractive index via Edlén equation, delivering 0.5 ppm wavelength accuracy over a 12-meter measurement span.',
+                section2Title: 'Precision Bed Re-Scraping & Pitch Error Compensation',
+                steps: [
+                    { num: '01', title: '3D Laser Volumetric Grid Mapping', desc: 'Measuring 120 discrete travel stations along linear guideways for linear error, pitch, yaw, and roll.' },
+                    { num: '02', title: 'Hand Scraping High Points', desc: 'Master craftsmen hand scrape cast-iron way liners to achieve 25 bearing spots per square inch.' },
+                    { num: '03', title: 'CNC Controller Pitch Error Table Loading', desc: 'Uploading laser compensation tables into Siemens 840D / Heidenhain CNC controllers to nullify residual lead errors.' }
+                ],
+                takeaways: [
+                    'Laser volumetric compensation reduced 12-meter positioning error from 0.068mm down to 0.0038mm.',
+                    'Aerospace wing spar scrap rate dropped to absolute zero.',
+                    'Machine recalibration certified under ISO 230-2 standards.'
+                ],
+                tags: ['LASER METROLOGY', 'MACHINE BEDS', 'HAND SCRAPING', 'GANTRY MILLS', 'ABBE ERROR'],
+                nextSlug: 'oil-cleanliness'
+            },
+            'oil-cleanliness': {
+                slug: 'oil-cleanliness',
+                category: 'PREDICTIVE MAINTENANCE',
+                title: 'ISO 4406 Oil Cleanliness Standards',
+                highlight: 'Stamping Press Hydraulics',
+                lead: 'Spectrometric ferrous debris profiling and continuous multi-stage centrifuge filtration to eliminate hydraulic valve spool scoring and cylinder seal degradation.',
+                date: 'October 28, 2026',
+                readTime: '6 MIN READ',
+                author: 'Arthur Pendelton, PE',
+                role: 'Senior Heavy Hydraulics Auditor',
+                avatar: 'assets/images/team-arthur-pendelton.jpg',
+                heroImg: 'assets/images/sector-chemical-infrastructure.jpg',
+                secondaryImg: 'assets/images/sector-construction-mining.jpg',
+                diagramCaption: 'FIG 6.1: Laser particle counter continuous spectroscopic diagnostic output on main hydraulic return manifold.',
+                specMachine: '800-Ton Automotive Stamping Press',
+                specSpeed: 'Continuous Duty Cycle',
+                specBalance: 'ISO 4406 14/12/09',
+                specTolerance: 'Moisture < 100 PPM',
+                abstract: 'Over 75% of hydraulic component failures stem from particulate contamination. Silt particles between 3 and 10 microns match precision spool clearances, acting like liquid sandpaper.',
+                section1Title: 'The Invisible Threat: Silt-Sized Particle Wear',
+                section1Content: '<p>Over 75% of hydraulic failures trace directly to fluid contamination. While coarse filters catch particles larger than 25 microns, particles between 3 and 10 microns matching valve spool clearance tolerances remain suspended, acting like liquid sandpaper and scoring polished surfaces.</p><p>As clearance opens, proportional valves lose metering precision, leading to erratic press ram descent rates and hydraulic lockups.</p>',
+                noteTitle: 'ISO 4406 3-Digit Code Matrix',
+                noteText: 'ISO 4406 designates particle counts at >4µm, >6µm, and >14µm per milliliter. Upgrading from 19/17/14 to 14/12/09 extends hydraulic pump lifecycle by 400%.',
+                section2Title: 'Contamination Elimination & Kidney Loop Installation',
+                steps: [
+                    { num: '01', title: 'Laser Particle Counter Benchmarking', desc: 'In-line optical spectroscopy logging real-time particle concentration and moisture saturation percentage.' },
+                    { num: '02', title: 'Offline Kidney-Loop Microfiltration', desc: 'Continuous off-line filtration loops removing micro-silt down to 1 micron without causing system flow drop.' },
+                    { num: '03', title: 'Varnish & Oxidation Interception', desc: 'Electrostatic oil purifiers capturing sub-micron soft contaminants before resin forms on valve spools.' }
+                ],
+                takeaways: [
+                    'Fluid cleanliness brought from ISO 21/18/15 down to pristine ISO 14/12/09.',
+                    'Proportional valve replacement frequency reduced from quarterly to once every 4 years.',
+                    'Saved over $180,000 in annual hydraulic fluid replacement purchases.'
+                ],
+                tags: ['OIL CLEANLINESS', 'ISO 4406', 'HYDRAULIC FILTRATION', 'PREDICTIVE OIL ANALYSIS', 'STAMPING PRESSES'],
+                nextSlug: 'servo-tuning'
+            },
+            'servo-tuning': {
+                slug: 'servo-tuning',
+                category: 'INDUSTRIAL AUTOMATION',
+                title: 'PLC Servo Tuning & Resonant Chatter',
+                highlight: 'High-Speed Milling Dynamics',
+                lead: 'Bode plot frequency analysis and adaptive notch filter implementation for aerospace titanium and Inconel high-speed milling operations.',
+                date: 'October 15, 2026',
+                readTime: '9 MIN READ',
+                author: 'David Chen',
+                role: 'Lead Mechatronics Specialist',
+                avatar: 'assets/images/team-david-chen.jpg',
+                heroImg: 'assets/images/home2-hero-bg.jpg',
+                secondaryImg: 'assets/images/sector-automotive-robotics.jpg',
+                diagramCaption: 'FIG 7.2: Closed-loop Bode frequency response plot highlighting 185 Hz structural mechanical resonance.',
+                specMachine: 'Siemens Sinamics S120 5-Axis CNC Mill',
+                specSpeed: '12,000 RPM / Feed 8 m/min',
+                specBalance: 'Notch Filter: -24 dB',
+                specTolerance: 'Surface Ra < 0.4 µm',
+                abstract: 'When cutting forces match a CNC machine frame’s natural frequency, feedback loops amplify structural oscillations. This technical report demonstrates how bi-quad digital notch filters eliminate chatter marks in titanium machining.',
+                section1Title: 'Structural Mechanical-Electrical Resonance Coupling',
+                section1Content: '<p>When high-speed milling cutters engage tough aerospace alloys, cutting forces stimulate the machine tool\'s structural natural frequency. If the motor velocity feedback loop amplifies this resonant frequency, violent chatter marks ruin surface finish and shatter carbide tooling within seconds.</p><p>Simply slowing feedrates reduces chatter but destroys production throughput and escalates tool wear.</p>',
+                noteTitle: 'Nyquist Stability & Phase Margin Target',
+                noteText: 'Targeting a minimum 45° phase margin and 12 dB gain margin across the closed velocity loop guarantees dynamic stability under heavy roughing cuts.',
+                section2Title: 'Adaptive Notch Filter Implementation',
+                steps: [
+                    { num: '01', title: 'Swept-Sine Frequency Response Measurement', desc: 'Injecting sinusoidal speed excitation to plot mechanical resonance Bode graphs.' },
+                    { num: '02', title: 'Bi-Quad Digital Notch Filter Calibration', desc: 'Setting dual frequency notch filters centered precisely on the 185 Hz and 340 Hz resonance peaks.' },
+                    { num: '03', title: 'High-Gain Velocity Feedforward Parameterization', desc: 'Raising proportional velocity loop gain Kv by 35%, slashing contouring lag by half.' }
+                ],
+                takeaways: [
+                    'Chatter-free roughing feedrates increased by 42% on titanium turbine disks.',
+                    'Carbide end-mill tool life extended from 45 minutes to over 210 minutes.',
+                    'Surface finish improved from Ra 1.8 µm down to mirror-grade Ra 0.35 µm.'
+                ],
+                tags: ['SERVO TUNING', 'CHATTER SUPPRESSION', 'BODE PLOT', 'AEROSPACE MILLING', 'SIEMENS CNC'],
+                nextSlug: 'turcite-scraping'
+            },
+            'turcite-scraping': {
+                slug: 'turcite-scraping',
+                category: 'MACHINERY OVERHAUL',
+                title: 'Turcite-B Way Liner Application',
+                highlight: 'Zero Stick-Slip Hand Scraping',
+                lead: 'Achieving 25 contact points per square inch on precision cast-iron machine ways for heavy lathe saddles and horizontal boring mills.',
+                date: 'October 02, 2026',
+                readTime: '11 MIN READ',
+                author: 'Elena Rostova, PE',
+                role: 'Head of Predictive Vibration & Metrology',
+                avatar: 'assets/images/team-elena-rostova.jpg',
+                heroImg: 'assets/images/hero-engineer.jpg',
+                secondaryImg: 'assets/images/hero-equipment-showcase.jpg',
+                diagramCaption: 'FIG 8.4: Master granite straight-edge blue rub test displaying 26 contact points per square inch on Turcite-B saddle liner.',
+                specMachine: 'Heavy Duty Horizontal Boring Mill',
+                specSpeed: 'Feed 0.05 - 1,200 mm/min',
+                specBalance: 'Contact Density: 25 PPI',
+                specTolerance: 'Friction Coeff: < 0.05',
+                abstract: 'At micro-feedrates, conventional metal-to-metal guideways suffer from stick-slip friction, causing erratic step motions. Applying bonded Turcite-B with hand-scraped oil reservoirs delivers buttery sub-micron positioning.',
+                section1Title: 'The Physics of Guideway Stick-Slip Motion',
+                section1Content: '<p>At micro-feedrates below 0.1 mm/min, static friction exceeds kinetic friction, causing machine saddles to jump forward rather than slide smoothly. This stick-slip phenomenon causes catastrophic steps on finely turned shafts and destroys positioning repeatability.</p><p>Turcite-B PTFE composite provides nearly identical static and dynamic friction coefficients, eradicating stick-slip across all operating speeds.</p>',
+                noteTitle: 'Points Per Square Inch (PPI) Criterion',
+                noteText: 'Master gauge blue rub testing must reveal a minimum of 25 uniformly dispersed contact points per square inch to guarantee continuous hydrodynamic oil wedge formation.',
+                section2Title: 'Way Liner Bonding and Master Scraping Workflow',
+                steps: [
+                    { num: '01', title: 'Guideway Substrate Chemical Degreasing & Milling', desc: 'Milling 1.8mm depth pockets into saddle bottoms and grit-blasting to achieve Ra 6.3 bonding profile.' },
+                    { num: '02', title: 'Vacuum-Bagged Epoxy Clamping', desc: 'Applying Waylock adhesive under continuous pneumatic pressure clamps to eliminate trapped air pockets.' },
+                    { num: '03', title: 'Hand Scraping to Granite Master Parallel', desc: 'Certified hand scrapers apply carbide blades, cutting oil retention pockets until 25 PPI contact is verified.' }
+                ],
+                takeaways: [
+                    'Stick-slip eliminated completely down to 0.01 mm/min creep speed.',
+                    'Axis positioning repeatability restored to ±0.002mm over full 4-meter travel.',
+                    'Dampening coefficient improved by 300%, suppressing cutting chatter.'
+                ],
+                tags: ['TURCITE-B', 'HAND SCRAPING', 'STICK-SLIP', 'MACHINE REBUILD', 'GUIDEWAYS'],
+                nextSlug: 'turbine-resonance'
+            }
+        };
+
+        // Router & DOM Hydration Function
+        function loadArticle(slug) {
+            const article = articlesData[slug] || articlesData['turbine-resonance'];
+
+            // 1. Page Title & Meta
+            document.getElementById('pageTitle').textContent = `${article.title} | MachinaCare Journal`;
+            document.title = `${article.title} | MachinaCare Journal`;
+
+            // 2. Breadcrumbs & Badges
+            document.getElementById('articleBreadcrumbCat').textContent = article.category;
+            document.getElementById('articleCategoryBadge').textContent = article.category;
+            document.getElementById('articleReadTime').innerHTML = `<i class="bi bi-clock"></i> ${article.readTime}`;
+            document.getElementById('articleDate').innerHTML = `<i class="bi bi-calendar3 text-yellow"></i> Published: ${article.date}`;
+            document.getElementById('articleAuthorMeta').innerHTML = `<i class="bi bi-person-badge text-yellow"></i> Author: ${article.author}`;
+
+            // 3. Hero Headlines & Leads
+            document.getElementById('articleTitle').innerHTML = `${article.title}:<br><span class="text-yellow title-yellow-italic">${article.highlight}</span>`;
+            document.getElementById('articleLead').textContent = article.lead;
+
+            // 4. Hero Background
+            const heroSec = document.getElementById('articleHero');
+            if (heroSec) {
+                heroSec.style.backgroundImage = `url('${article.heroImg}')`;
+            }
+
+            // 5. Author Bar
+            document.getElementById('authorAvatar').src = article.avatar;
+            document.getElementById('authorName').textContent = article.author;
+            document.getElementById('authorRole').textContent = article.role;
+
+            // 6. Article Abstract & Spec HUD
+            document.getElementById('articleOpening').textContent = article.abstract;
+            document.getElementById('specMachine').textContent = article.specMachine;
+            document.getElementById('specSpeed').textContent = article.specSpeed;
+            document.getElementById('specBalance').textContent = article.specBalance;
+            document.getElementById('specTolerance').textContent = article.specTolerance;
+
+            // 7. Section 1
+            document.getElementById('section1Title').textContent = article.section1Title;
+            document.getElementById('section1Content').innerHTML = article.section1Content;
+
+            // 8. Note Callout
+            document.getElementById('noteTitle').textContent = article.noteTitle;
+            document.getElementById('noteText').textContent = article.noteText;
+
+            // 9. Secondary Image
+            const secImg = document.getElementById('articleSecondaryImg');
+            if (secImg) {
+                secImg.src = article.secondaryImg;
+            }
+            document.getElementById('diagramCaption').textContent = article.diagramCaption;
+
+            // 10. Section 2 & Steps
+            document.getElementById('section2Title').textContent = article.section2Title;
+            const stepsContainer = document.getElementById('articleStepsContainer');
+            if (stepsContainer) {
+                stepsContainer.innerHTML = article.steps.map(s => `
+                    <div class="process-step-item p-3 rounded-3 d-flex align-items-start gap-3">
+                        <span class="step-badge-num">${s.num}</span>
+                        <div>
+                            <strong class="d-block text-white mb-1">${s.title}</strong>
+                            <p class="text-silver small mb-0">${s.desc}</p>
+                        </div>
+                    </div>
+                `).join('');
+            }
+
+            // 11. Takeaways
+            const takeawaysList = document.getElementById('articleTakeawaysList');
+            if (takeawaysList) {
+                takeawaysList.innerHTML = article.takeaways.map(t => `
+                    <li><i class="bi bi-check2-circle text-yellow"></i> ${t}</li>
+                `).join('');
+            }
+
+            // 12. Tags
+            const tagsContainer = document.getElementById('articleTagsContainer');
+            if (tagsContainer) {
+                tagsContainer.innerHTML = article.tags.map(t => `
+                    <span class="article-tag">${t}</span>
+                `).join('');
+            }
+
+            // 13. Next Button
+            const nextBtn = document.getElementById('nextArticleBtn');
+            if (nextBtn) {
+                const nextArt = articlesData[article.nextSlug];
+                if (nextArt) {
+                    nextBtn.href = `blog-detail.html?post=${article.nextSlug}`;
+                    nextBtn.innerHTML = `Next: ${nextArt.title.split(':')[0]} <i class="bi bi-arrow-right"></i>`;
+                }
+            }
+
+            // 14. Sidebar Other Articles List
+            const sidebarNav = document.getElementById('sidebarArticlesNav');
+            if (sidebarNav) {
+                sidebarNav.innerHTML = Object.keys(articlesData).map(k => {
+                    const a = articlesData[k];
+                    const isActive = a.slug === article.slug;
+                    return `
+                        <li>
+                            <a href="blog-detail.html?post=${a.slug}" class="sidebar-article-item ${isActive ? 'active' : ''}">
+                                <span class="d-block small text-yellow fw-bold">${a.category}</span>
+                                <strong class="d-block text-white small">${a.title}</strong>
+                            </a>
+                        </li>
+                    `;
+                }).join('');
+            }
+
+            // 15. Related Articles at Bottom (Pick 3 different articles)
+            const relatedContainer = document.getElementById('relatedArticlesContainer');
+            if (relatedContainer) {
+                const otherSlugs = Object.keys(articlesData).filter(s => s !== article.slug).slice(0, 3);
+                relatedContainer.innerHTML = otherSlugs.map(s => {
+                    const r = articlesData[s];
+                    return `
+                        <div class="col-md-4">
+                            <div class="related-article-card h-100 rounded-4 overflow-hidden d-flex flex-column justify-content-between">
+                                <div class="related-img-wrap position-relative">
+                                    <img src="${r.heroImg}" onerror="this.onerror=null; this.src='assets/images/hero-equipment-showcase.jpg';" alt="${r.title}" class="w-100 h-100 object-fit-cover">
+                                    <span class="related-pill-tag">${r.category}</span>
+                                </div>
+                                <div class="p-4 flex-grow-1 d-flex flex-column justify-content-between">
+                                    <div>
+                                        <div class="small text-silver mb-2"><i class="bi bi-clock text-yellow"></i> ${r.readTime} &bull; ${r.date}</div>
+                                        <h5 class="related-card-title text-white mb-3">${r.title}</h5>
+                                        <p class="small text-silver mb-3">${r.lead.substring(0, 110)}...</p>
+                                    </div>
+                                    <a href="blog-detail.html?post=${r.slug}" class="read-intel-link mt-auto">
+                                        Read Briefing <i class="bi bi-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                }).join('');
+            }
+
+            // Scroll smoothly to top on article switch
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            // Read query params from URL
+            const urlParams = new URLSearchParams(window.location.search);
+            const targetPost = urlParams.get('post') || urlParams.get('article') || urlParams.get('slug') || 'turbine-resonance';
+            loadArticle(targetPost);
+
+            // Copy Link Button
+            const copyBtn = document.getElementById('copyArticleLinkBtn');
+            const copyFeedback = document.getElementById('copyFeedback');
+            if (copyBtn) {
+                copyBtn.addEventListener('click', async () => {
+                    try {
+                        await navigator.clipboard.writeText(window.location.href);
+                        if (copyFeedback) {
+                            copyFeedback.classList.remove('d-none');
+                            setTimeout(() => copyFeedback.classList.add('d-none'), 2500);
+                        }
+                    } catch (err) {
+                        alert('Article link copied to clipboard!');
+                    }
+                });
+            }
+
+            // Scroll Reading Progress Bar
+            const progressFill = document.getElementById('readingProgress');
+            window.addEventListener('scroll', () => {
+                const totalHeight = document.documentElement.scrollHeight - window.innerHeight;
+                if (totalHeight > 0) {
+                    const progress = (window.scrollY / totalHeight) * 100;
+                    if (progressFill) progressFill.style.width = `${progress}%`;
+                }
+            });
+
+            // Table of Contents Active Link Highlighting
+            const tocLinks = document.querySelectorAll('.sidebar-toc-links a');
+            window.addEventListener('scroll', () => {
+                let current = '';
+                const sections = document.querySelectorAll('#executiveSummary, #diagnostics, #technicalNote, #protocol, #takeaways');
+                sections.forEach(sec => {
+                    const top = sec.offsetTop - 180;
+                    if (window.scrollY >= top) {
+                        current = sec.getAttribute('id');
+                    }
+                });
+                tocLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === `#${current}`) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>

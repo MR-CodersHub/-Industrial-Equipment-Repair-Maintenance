@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="MachinaCare Enterprise Client Portal - Secure access for plant directors, maintenance superintendents, and operations managers to active telemetry, service tickets, and engineering dispatch.">
+    <title>Client Portal Login | MachinaCare Industrial Solutions</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <!-- MachinaCare Brand Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <link rel="alternate icon" href="assets/images/favicon.svg">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="portal-body">
+    <div class="portal-page-wrapper">
+
+        <!-- ================= PORTAL NAVBAR ================= -->
+        <header class="portal-navbar">
+            <div class="container-fluid px-3 px-xl-5">
+                <div class="d-flex align-items-center justify-content-between">
+                    <a class="navbar-brand d-flex align-items-center" href="index.html">
+                        <span class="brand-mark"><i class="bi bi-gear-fill"></i></span>
+                        <span class="brand-copy">Machina<span>Care</span><small>INDUSTRIAL SOLUTIONS</small></span>
+                    </a>
+
+                    <div class="d-flex align-items-center gap-3">
+                        <span class="portal-nav-badge d-none d-md-inline-flex">
+                            <i class="bi bi-shield-lock-fill"></i> TLS 1.3 / ISO 27001 SECURE PORTAL
+                        </span>
+                        <button class="tool-btn rtl-pill-btn" id="directionToggle" title="Switch text direction">
+                            <i class="bi bi-translate"></i> <span class="rtl-label">RTL</span>
+                        </button>
+                        <button class="tool-btn circle-tool" id="themeToggle" title="Toggle theme">
+                            <i class="bi bi-sun"></i>
+                        </button>
+                        <a href="index.html" class="portal-back-link ms-2">
+                            <i class="bi bi-arrow-left"></i> <span class="d-none d-sm-inline">Main Site</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main class="flex-grow-1">
+
+            <!-- ================= 01. SPLIT LOGIN HERO ================= -->
+            <section class="portal-hero-section">
+                <div class="container">
+                    <div class="portal-split-container">
+                        <div class="row g-0">
+
+                            <!-- LEFT COLUMN: CINEMATIC INDUSTRIAL IMAGE & TELEMETRY -->
+                            <div class="col-lg-6">
+                                <div class="portal-showcase-panel"
+                                    style="background-image: url('assets/images/portal-login-hero.jpg');">
+                                    <div class="portal-showcase-scrim"></div>
+
+                                    <div class="portal-showcase-content">
+                                        <a href="index.html" class="portal-showcase-logo text-decoration-none mb-3 d-inline-flex align-items-center" title="Return to MachinaCare Home">
+                                            <span class="brand-mark"><i class="bi bi-gear-fill"></i></span>
+                                            <span class="brand-copy ms-2 text-white">Machina<span style="color:var(--yellow)">Care</span></span>
+                                        </a>
+                                        <div class="portal-showcase-tagline">
+                                            <i class="bi bi-cpu-fill"></i> SCADA &amp; Diagnostic Dispatch Hub
+                                        </div>
+                                        <h1 class="portal-showcase-title">
+                                            Engineering Across <span>Every Class.</span>
+                                        </h1>
+                                        <p class="portal-showcase-desc">
+                                            Direct terminal interface for plant superintendents, vibration fellows, and
+                                            maintenance directors. Monitor active work orders, vibration harmonics, and
+                                            rapid breakdown dispatch in real time.
+                                        </p>
+
+                                        <!-- Real-time Telemetry Strip -->
+                                        <div class="portal-telemetry-strip">
+                                            <div class="portal-telemetry-box">
+                                                <div class="portal-telemetry-label">
+                                                    <i class="bi bi-activity text-warning"></i> Dispatch SLA
+                                                </div>
+                                                <div class="portal-telemetry-val">&lt; 45 Mins</div>
+                                            </div>
+                                            <div class="portal-telemetry-box">
+                                                <div class="portal-telemetry-label">
+                                                    <i class="bi bi-shield-check text-success"></i> ISO Standard
+                                                </div>
+                                                <div class="portal-telemetry-val">ISO 9001:2015</div>
+                                            </div>
+                                            <div class="portal-telemetry-box">
+                                                <div class="portal-telemetry-label">
+                                                    <i class="bi bi-broadcast text-info"></i> Active Telemetry
+                                                </div>
+                                                <div class="portal-telemetry-val">Live Sensors</div>
+                                            </div>
+                                            <div class="portal-telemetry-box">
+                                                <div class="portal-telemetry-label">
+                                                    <i class="bi bi-hdd-network text-warning"></i> Security State
+                                                </div>
+                                                <div class="portal-telemetry-val">NIST SP 800-82</div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="portal-showcase-footer">
+                                        <div class="portal-status-pill">
+                                            <span class="portal-status-dot"></span> Telemetry Gateway: Operational
+                                        </div>
+                                        <div class="text-white-50 small">
+                                            Node: MC-DISPATCH-EAST-01
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- RIGHT COLUMN: CLEAN INDUSTRIAL LOGIN PANEL -->
+                            <div class="col-lg-6">
+                                <div class="portal-form-panel">
+                                    <div class="portal-form-header">
+                                        <div class="portal-form-kicker">
+                                            <i class="bi bi-terminal-split"></i> Client Service Portal
+                                        </div>
+                                        <h2 class="portal-form-title">Secure Portal Sign In</h2>
+                                        <p class="portal-form-subtitle">
+                                            Enter your plant authorization credentials to access diagnostic logs, open
+                                            tickets, and scheduled machine maintenance overhauls.
+                                        </p>
+                                    </div>
+
+                                    <!-- Feedback Alert Banner -->
+                                    <div id="loginAlert" class="alert alert-warning py-2 px-3 d-none mb-3" role="alert"
+                                        style="font-size: 13px; border-radius: 6px;">
+                                        <i class="bi bi-info-circle-fill me-1"></i> <span id="loginAlertMsg"></span>
+                                    </div>
+
+                                    <!-- Social / OAuth SSO Authentication -->
+                                    <div class="portal-oauth-grid">
+                                        <button type="button" class="btn-portal-oauth" onclick="handleOAuthLogin('Google')">
+                                            <svg width="18" height="18" viewBox="0 0 24 24">
+                                                <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
+                                                <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.33 24 12 24z"/>
+                                                <path fill="#FBBC05" d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z"/>
+                                                <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.33 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z"/>
+                                            </svg>
+                                            <span>Continue with Google</span>
+                                        </button>
+                                        <button type="button" class="btn-portal-oauth" onclick="handleOAuthLogin('Apple')">
+                                            <i class="bi bi-apple"></i>
+                                            <span>Continue with Apple</span>
+                                        </button>
+                                    </div>
+
+                                    <div class="portal-auth-divider">
+                                        <span>OR ENTERPRISE CREDENTIALS</span>
+                                    </div>
+
+                                    <form id="clientLoginForm" onsubmit="handlePortalLogin(event)">
+                                        <!-- Business Email -->
+                                        <div class="portal-field-group">
+                                            <label class="portal-label" for="loginEmail">Business / Plant Email</label>
+                                            <div class="portal-input-wrapper">
+                                                <i class="bi bi-envelope portal-input-icon"></i>
+                                                <input type="email" class="portal-input" id="loginEmail"
+                                                    placeholder="director@plantfacilities.com" required autocomplete="email">
+                                            </div>
+                                        </div>
+
+                                        <!-- Master Password -->
+                                        <div class="portal-field-group">
+                                            <div class="d-flex justify-content-between align-items-center mb-1">
+                                                <label class="portal-label mb-0" for="loginPassword">Portal Password</label>
+                                                <a href="#forgotModal" data-bs-toggle="modal" class="portal-link small">
+                                                    Forgot Password?
+                                                </a>
+                                            </div>
+                                            <div class="portal-input-wrapper">
+                                                <i class="bi bi-key portal-input-icon"></i>
+                                                <input type="password" class="portal-input" id="loginPassword"
+                                                    placeholder="••••••••••••" required autocomplete="current-password">
+                                                <button type="button" class="portal-password-toggle"
+                                                    onclick="togglePasswordVisibility('loginPassword', this)"
+                                                    title="Toggle password view">
+                                                    <i class="bi bi-eye"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+
+                                        <!-- Remember Me & Terminal Keep-Alive -->
+                                        <div class="portal-remember-row">
+                                            <label class="portal-checkbox-label">
+                                                <input type="checkbox" id="rememberMe" checked>
+                                                <span>Keep terminal session active</span>
+                                            </label>
+                                            <span class="text-secondary small d-none d-sm-inline">24-hr Timeout</span>
+                                        </div>
+
+                                        <!-- Sign In Submit Button -->
+                                        <button type="submit" class="btn-portal-submit" id="loginSubmitBtn">
+                                            <span>Authenticate &amp; Enter Portal</span>
+                                            <i class="bi bi-arrow-right"></i>
+                                        </button>
+
+                                        <!-- Switch to Sign Up -->
+                                        <div class="portal-switch-prompt">
+                                            Don't have an enterprise facility account?
+                                            <a href="signup.html" class="portal-link ms-1">Register Your Plant &rarr;</a>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= 02. TRUST INDICATORS ================= -->
+            <section class="portal-trust-section">
+                <div class="container">
+                    <div class="portal-trust-grid">
+                        <!-- Trust 01: Secure Access -->
+                        <div class="portal-trust-card">
+                            <div class="portal-trust-icon">
+                                <i class="bi bi-shield-lock"></i>
+                            </div>
+                            <div>
+                                <h3 class="portal-trust-title">Secure Access</h3>
+                                <p class="portal-trust-desc">
+                                    Enforced 256-bit TLS encryption, ISO/IEC 27001 compliant credential isolation, and
+                                    session anomaly intrusion detection.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Trust 02: Data Protection -->
+                        <div class="portal-trust-card">
+                            <div class="portal-trust-icon">
+                                <i class="bi bi-database-lock"></i>
+                            </div>
+                            <div>
+                                <h3 class="portal-trust-title">Data Protection</h3>
+                                <p class="portal-trust-desc">
+                                    Proprietary SCADA logs and facility CAD blueprints are strictly isolated under NIST SP
+                                    800-82 cybersecurity standards.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Trust 03: Client Support -->
+                        <div class="portal-trust-card">
+                            <div class="portal-trust-icon">
+                                <i class="bi bi-headset"></i>
+                            </div>
+                            <div>
+                                <h3 class="portal-trust-title">Dedicated Support</h3>
+                                <p class="portal-trust-desc">
+                                    Direct telephone and live console access to certified mechanical engineering
+                                    directors 24/7/365 with &lt;45 min triage SLA.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= 03. PORTAL BENEFITS ================= -->
+            <section class="portal-benefits-section">
+                <div class="container">
+                    <div class="portal-section-header">
+                        <span class="portal-section-kicker">Unified Plant Intelligence</span>
+                        <h2 class="portal-section-title">What You Access Inside The Portal</h2>
+                        <p class="portal-section-desc">
+                            Designed specifically for industrial plant managers and technical operations crews to
+                            eliminate downtime friction and simplify multi-asset overhauls.
+                        </p>
+                    </div>
+
+                    <div class="portal-benefits-grid">
+                        <!-- Benefit 01 -->
+                        <div class="portal-benefit-card">
+                            <div class="portal-benefit-num">01</div>
+                            <h3 class="portal-benefit-heading">Instant Service Requests</h3>
+                            <p class="portal-benefit-body">
+                                Mobilize emergency triage or book scheduled machine shop overhauls with zero phone wait
+                                times. Upload symptom logs, error codes, and photos directly.
+                            </p>
+                            <ul class="portal-benefit-specs">
+                                <li><i class="bi bi-check2-circle"></i> Rapid breakdown red-alert priority routing</li>
+                                <li><i class="bi bi-check2-circle"></i> Real-time technician GPS tracking &amp; ETA</li>
+                                <li><i class="bi bi-check2-circle"></i> Digital work orders and authorization sign-offs</li>
+                            </ul>
+                        </div>
+
+                        <!-- Benefit 02 -->
+                        <div class="portal-benefit-card">
+                            <div class="portal-benefit-num">02</div>
+                            <h3 class="portal-benefit-heading">Predictive Maintenance Telemetry</h3>
+                            <p class="portal-benefit-body">
+                                Review FFT vibration resonance spectrograms, dynamic bearing clearance wear curves, and
+                                infrared thermography scans across all facility machinery.
+                            </p>
+                            <ul class="portal-benefit-specs">
+                                <li><i class="bi bi-check2-circle"></i> Triaxial acceleration &amp; velocity trending</li>
+                                <li><i class="bi bi-check2-circle"></i> Early micro-fracture &amp; fatigue warnings</li>
+                                <li><i class="bi bi-check2-circle"></i> Automated lubrication interval notifications</li>
+                            </ul>
+                        </div>
+
+                        <!-- Benefit 03 -->
+                        <div class="portal-benefit-card">
+                            <div class="portal-benefit-num">03</div>
+                            <h3 class="portal-benefit-heading">Audit-Ready Project Records</h3>
+                            <p class="portal-benefit-body">
+                                Centralized historical archive for all machine inspection sheets, laser alignment
+                                runout certificates, balance reports, and OEM-spec schematics.
+                            </p>
+                            <ul class="portal-benefit-specs">
+                                <li><i class="bi bi-check2-circle"></i> NIST-traceable calibration certificates</li>
+                                <li><i class="bi bi-check2-circle"></i> Full ISO 9001 / OSHA safety audit compliance</li>
+                                <li><i class="bi bi-check2-circle"></i> Lifetime asset service ledger &amp; warranty logs</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= 04. NEED ASSISTANCE? ================= -->
+            <section class="portal-assist-section">
+                <div class="container">
+                    <div class="portal-assist-banner">
+                        <div class="portal-assist-hazard"></div>
+                        <div class="row align-items-center g-4">
+                            <div class="col-lg-8">
+                                <div class="d-flex align-items-center gap-2 mb-2">
+                                    <span class="badge bg-warning text-dark fw-bold px-2 py-1">24/7 TECHNICAL DESK</span>
+                                    <span class="text-white-50 small">Engineering Field Command</span>
+                                </div>
+                                <h3 class="portal-assist-heading">Need Urgent Access Or Encountering An Issue?</h3>
+                                <p class="portal-assist-sub">
+                                    Our industrial dispatch desk is permanently manned by senior mechanical engineers. If
+                                    your plant is facing an emergency breakdown or you require immediate credential
+                                    escalation, reach out directly.
+                                </p>
+                            </div>
+                            <div class="col-lg-4 text-lg-end">
+                                <div class="d-flex flex-column flex-sm-row flex-lg-column gap-2 justify-content-lg-end">
+                                    <a href="tel:18005550198" class="portal-assist-contact-pill">
+                                        <i class="bi bi-telephone-fill"></i>
+                                        <span>+1 (800) 555-0198</span>
+                                    </a>
+                                    <a href="mailto:dispatch@machinacare.com" class="portal-assist-contact-pill">
+                                        <i class="bi bi-envelope-fill"></i>
+                                        <span>dispatch@machinacare.com</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- ================= 05. FOOTER ================= -->
+        <footer class="portal-footer">
+            <div class="container">
+                <div class="row align-items-center gy-3">
+                    <div class="col-md-6 text-center text-md-start">
+                        <p class="portal-footer-copy">
+                            &copy; 2026 MachinaCare Industrial Solutions. Mission-Critical Plant Reliability.
+                        </p>
+                    </div>
+                    <div class="col-md-6">
+                        <ul class="portal-footer-links justify-content-center justify-content-md-end">
+                            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+                            <li><a href="faq.html">Technical FAQs</a></li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- ================= FORGOT PASSWORD MODAL ================= -->
+    <div class="modal fade" id="forgotModal" tabindex="-1" aria-labelledby="forgotModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content" style="background: #0e1924; border: 1px solid rgba(245, 184, 0, 0.4); color: #fff;">
+                <div class="modal-header border-bottom border-secondary border-opacity-25">
+                    <h5 class="modal-title font-rajdhani fw-bold" id="forgotModalLabel">
+                        <i class="bi bi-key text-warning me-2"></i>Reset Portal Credentials
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <p class="text-light small mb-3">
+                        Enter your registered enterprise facility email address. Our security dispatch system will send an authorized password reset token and cryptographic verification link.
+                    </p>
+                    <div class="portal-field-group mb-3">
+                        <label class="portal-label" for="resetEmail">Registered Business Email</label>
+                        <div class="portal-input-wrapper">
+                            <i class="bi bi-envelope portal-input-icon"></i>
+                            <input type="email" class="portal-input" id="resetEmail" placeholder="user@company.com" required>
+                        </div>
+                    </div>
+                    <div id="resetSuccessMsg" class="alert alert-success d-none py-2 px-3 small">
+                        <i class="bi bi-check-circle-fill me-1"></i> A secure password reset link has been dispatched to your corporate inbox.
+                    </div>
+                </div>
+                <div class="modal-footer border-top border-secondary border-opacity-25">
+                    <button type="button" class="btn btn-outline-secondary btn-sm" data-bs-dismiss="modal">Cancel</button>
+                    <button type="button" class="btn btn-warning btn-sm text-dark fw-bold px-3" onclick="handleResetSubmit()">
+                        Send Reset Link <i class="bi bi-send ms-1"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/motion@latest/dist/motion.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        // OAuth Sign-In Handler
+        function handleOAuthLogin(provider) {
+            const alertBox = document.getElementById('loginAlert');
+            const alertMsg = document.getElementById('loginAlertMsg');
+            alertBox.className = 'alert alert-info py-2 px-3 mb-3';
+            alertMsg.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span> Initializing secure single sign-on with ' + provider + '...';
+            alertBox.classList.remove('d-none');
+
+            setTimeout(() => {
+                alertBox.className = 'alert alert-success py-2 px-3 mb-3';
+                alertMsg.innerHTML = '<i class="bi bi-check-circle-fill me-1"></i> Authorized via ' + provider + ' Enterprise Identity. Redirecting to console...';
+                setTimeout(() => {
+                    window.location.href = 'index.html';
+                }, 1400);
+            }, 1200);
+        }
+
+        // Password Visibility Toggle
+        function togglePasswordVisibility(fieldId, btn) {
+            const field = document.getElementById(fieldId);
+            const icon = btn.querySelector('i');
+            if (field.type === 'password') {
+                field.type = 'text';
+                icon.className = 'bi bi-eye-slash';
+            } else {
+                field.type = 'password';
+                icon.className = 'bi bi-eye';
+            }
+        }
+
+        // Handle Portal Login
+        function handlePortalLogin(e) {
+            e.preventDefault();
+            const btn = document.getElementById('loginSubmitBtn');
+            const alertBox = document.getElementById('loginAlert');
+            const alertMsg = document.getElementById('loginAlertMsg');
+            const email = document.getElementById('loginEmail').value;
+
+            btn.disabled = true;
+            btn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span> Authenticating Terminal...';
+
+            setTimeout(() => {
+                btn.disabled = false;
+                btn.innerHTML = '<span>Authenticate &amp; Enter Portal</span> <i class="bi bi-arrow-right"></i>';
+                alertBox.className = 'alert alert-success py-2 px-3 mb-3';
+                alertMsg.innerHTML = '<strong>Authorization Verified.</strong> Welcome back, Plant Operations Director (' + email + '). Redirecting to console...';
+                alertBox.classList.remove('d-none');
+
+                setTimeout(() => {
+                    window.location.href = 'index.html';
+                }, 1600);
+            }, 1200);
+        }
+
+        // Handle Reset Link
+        function handleResetSubmit() {
+            const email = document.getElementById('resetEmail').value;
+            const successBox = document.getElementById('resetSuccessMsg');
+            if (!email || !email.includes('@')) {
+                alert('Please enter a valid business email address.');
+                return;
+            }
+            successBox.classList.remove('d-none');
+            setTimeout(() => {
+                const modal = bootstrap.Modal.getInstance(document.getElementById('forgotModal'));
+                if (modal) modal.hide();
+                successBox.classList.add('d-none');
+            }, 2500);
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Register your plant or manufacturing facility with MachinaCare. Get direct access to 24/7 emergency breakdown triage, certified vibration analysis fellows, and predictive overhaul support.">
+    <title>Enterprise Account Registration | MachinaCare Industrial Solutions</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <!-- MachinaCare Brand Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <link rel="alternate icon" href="assets/images/favicon.svg">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="portal-body">
+    <div class="portal-page-wrapper">
+
+        <!-- ================= PORTAL NAVBAR ================= -->
+        <header class="portal-navbar">
+            <div class="container-fluid px-3 px-xl-5">
+                <div class="d-flex align-items-center justify-content-between">
+                    <a class="navbar-brand d-flex align-items-center" href="index.html">
+                        <span class="brand-mark"><i class="bi bi-gear-fill"></i></span>
+                        <span class="brand-copy">Machina<span>Care</span><small>INDUSTRIAL SOLUTIONS</small></span>
+                    </a>
+
+                    <div class="d-flex align-items-center gap-3">
+                        <span class="portal-nav-badge d-none d-md-inline-flex">
+                            <i class="bi bi-patch-check-fill"></i> ENTERPRISE CLIENT ONBOARDING
+                        </span>
+                        <button class="tool-btn rtl-pill-btn" id="directionToggle" title="Switch text direction">
+                            <i class="bi bi-translate"></i> <span class="rtl-label">RTL</span>
+                        </button>
+                        <button class="tool-btn circle-tool" id="themeToggle" title="Toggle theme">
+                            <i class="bi bi-sun"></i>
+                        </button>
+                        <a href="index.html" class="portal-back-link ms-2">
+                            <i class="bi bi-arrow-left"></i> <span class="d-none d-sm-inline">Main Site</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main class="flex-grow-1">
+
+            <!-- ================= 01. REGISTRATION HERO & 02. CREATE ACCOUNT FORM ================= -->
+            <section class="portal-hero-section">
+                <div class="container">
+                    <div class="portal-split-container">
+                        <div class="row g-0">
+
+                            <!-- LEFT COLUMN: CINEMATIC INDUSTRIAL REGISTRATION SHOWCASE -->
+                            <div class="col-lg-5">
+                                <div class="portal-showcase-panel"
+                                    style="background-image: url('assets/images/portal-signup-hero.jpg');">
+                                    <div class="portal-showcase-scrim"></div>
+
+                                    <div class="portal-showcase-content">
+                                        <a href="index.html" class="portal-showcase-logo text-decoration-none mb-3 d-inline-flex align-items-center" title="Return to MachinaCare Home">
+                                            <span class="brand-mark"><i class="bi bi-gear-fill"></i></span>
+                                            <span class="brand-copy ms-2 text-white">Machina<span style="color:var(--yellow)">Care</span></span>
+                                        </a>
+                                        <div class="portal-showcase-tagline">
+                                            <i class="bi bi-shield-shaded"></i> Enterprise Engineering Alliance
+                                        </div>
+                                        <h1 class="portal-showcase-title">
+                                            Build Your Connection With <span>MachinaCare.</span>
+                                        </h1>
+                                        <p class="portal-showcase-desc">
+                                            Register your manufacturing facility, power station, or processing plant.
+                                            Establish your SLA tier, unlock on-demand dispatch, and connect directly
+                                            with mechanical directors and vibration diagnostic fellows.
+                                        </p>
+
+                                        <!-- Enterprise Stats Grid -->
+                                        <div class="portal-telemetry-strip">
+                                            <div class="portal-telemetry-box">
+                                                <div class="portal-telemetry-label">
+                                                    <i class="bi bi-building-check text-warning"></i> Facilities
+                                                </div>
+                                                <div class="portal-telemetry-val">450+ Plants</div>
+                                            </div>
+                                            <div class="portal-telemetry-box">
+                                                <div class="portal-telemetry-label">
+                                                    <i class="bi bi-truck text-success"></i> Field Units
+                                                </div>
+                                                <div class="portal-telemetry-val">128 Mobile Rigs</div>
+                                            </div>
+                                            <div class="portal-telemetry-box">
+                                                <div class="portal-telemetry-label">
+                                                    <i class="bi bi-stopwatch text-info"></i> Triage Time
+                                                </div>
+                                                <div class="portal-telemetry-val">&lt; 45 Mins</div>
+                                            </div>
+                                            <div class="portal-telemetry-box">
+                                                <div class="portal-telemetry-label">
+                                                    <i class="bi bi-check2-circle text-warning"></i> Resolution
+                                                </div>
+                                                <div class="portal-telemetry-val">99.4% First-Run</div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="portal-showcase-footer">
+                                        <div class="portal-status-pill">
+                                            <span class="portal-status-dot"></span> Onboarding Terminal Active
+                                        </div>
+                                        <div class="text-white-50 small">
+                                            Tier-1 Industrial Network
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- RIGHT COLUMN: REGISTRATION FORM -->
+                            <div class="col-lg-7">
+                                <div class="portal-form-panel">
+                                    <div class="portal-form-header">
+                                        <div class="portal-form-kicker">
+                                            <i class="bi bi-file-earmark-person-fill"></i> Account Initialization
+                                        </div>
+                                        <h2 class="portal-form-title">Create Your Enterprise Account</h2>
+                                        <p class="portal-form-subtitle">
+                                            Provide your plant and professional credentials. All enterprise profiles are
+                                            verified to ensure ISO 27001 data isolation.
+                                        </p>
+                                    </div>
+
+                                    <!-- Feedback Alert Banner -->
+                                    <div id="signupAlert" class="alert alert-success py-2 px-3 d-none mb-3" role="alert"
+                                        style="font-size: 13px; border-radius: 6px;">
+                                        <i class="bi bi-check-circle-fill me-1"></i> <span id="signupAlertMsg"></span>
+                                    </div>
+
+                                    <!-- Social / OAuth SSO Registration -->
+                                    <div class="portal-oauth-grid">
+                                        <button type="button" class="btn-portal-oauth" onclick="handleOAuthSignup('Google')">
+                                            <svg width="18" height="18" viewBox="0 0 24 24">
+                                                <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
+                                                <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.33 24 12 24z"/>
+                                                <path fill="#FBBC05" d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z"/>
+                                                <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.33 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z"/>
+                                            </svg>
+                                            <span>Continue with Google</span>
+                                        </button>
+                                        <button type="button" class="btn-portal-oauth" onclick="handleOAuthSignup('Apple')">
+                                            <i class="bi bi-apple"></i>
+                                            <span>Continue with Apple</span>
+                                        </button>
+                                    </div>
+
+                                    <div class="portal-auth-divider">
+                                        <span>OR REGISTER WITH WORK EMAIL</span>
+                                    </div>
+
+                                    <form id="clientSignupForm" onsubmit="handlePortalSignup(event)">
+                                        <div class="row g-3">
+                                            <!-- Full Name -->
+                                            <div class="col-sm-6">
+                                                <div class="portal-field-group mb-0">
+                                                    <label class="portal-label" for="regFullName">Full Name *</label>
+                                                    <div class="portal-input-wrapper">
+                                                        <i class="bi bi-person portal-input-icon"></i>
+                                                        <input type="text" class="portal-input" id="regFullName"
+                                                            placeholder="e.g. Arthur Pendelton" required>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- Company / Plant Name -->
+                                            <div class="col-sm-6">
+                                                <div class="portal-field-group mb-0">
+                                                    <label class="portal-label" for="regCompany">Company &amp; Facility Name *</label>
+                                                    <div class="portal-input-wrapper">
+                                                        <i class="bi bi-buildings portal-input-icon"></i>
+                                                        <input type="text" class="portal-input" id="regCompany"
+                                                            placeholder="e.g. Apex Automotive Plant 2" required>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- Business Email -->
+                                            <div class="col-sm-6">
+                                                <div class="portal-field-group mb-0">
+                                                    <label class="portal-label" for="regEmail">Corporate Business Email *</label>
+                                                    <div class="portal-input-wrapper">
+                                                        <i class="bi bi-envelope portal-input-icon"></i>
+                                                        <input type="email" class="portal-input" id="regEmail"
+                                                            placeholder="a.pendelton@apexauto.com" required>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- Direct Phone Number -->
+                                            <div class="col-sm-6">
+                                                <div class="portal-field-group mb-0">
+                                                    <label class="portal-label" for="regPhone">Direct Contact Phone *</label>
+                                                    <div class="portal-input-wrapper">
+                                                        <i class="bi bi-telephone portal-input-icon"></i>
+                                                        <input type="tel" class="portal-input" id="regPhone"
+                                                            placeholder="+1 (555) 019-2834" required>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- Password -->
+                                            <div class="col-sm-6">
+                                                <div class="portal-field-group mb-0">
+                                                    <label class="portal-label" for="regPassword">Create Master Password *</label>
+                                                    <div class="portal-input-wrapper">
+                                                        <i class="bi bi-shield-lock portal-input-icon"></i>
+                                                        <input type="password" class="portal-input" id="regPassword"
+                                                            placeholder="Min. 8 characters" required oninput="evaluatePasswordStrength(this.value)">
+                                                        <button type="button" class="portal-password-toggle"
+                                                            onclick="togglePasswordVisibility('regPassword', this)"
+                                                            title="Toggle password view">
+                                                            <i class="bi bi-eye"></i>
+                                                        </button>
+                                                    </div>
+                                                    <!-- Strength Meter -->
+                                                    <div class="portal-strength-meter">
+                                                        <div class="portal-strength-bar">
+                                                            <div class="portal-strength-segment" id="strSeg1"></div>
+                                                            <div class="portal-strength-segment" id="strSeg2"></div>
+                                                            <div class="portal-strength-segment" id="strSeg3"></div>
+                                                            <div class="portal-strength-segment" id="strSeg4"></div>
+                                                        </div>
+                                                        <div class="portal-strength-label">
+                                                            <span>Security Grade</span>
+                                                            <span id="strengthText" class="text-secondary">Enter password</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- Confirm Password -->
+                                            <div class="col-sm-6">
+                                                <div class="portal-field-group mb-0">
+                                                    <label class="portal-label" for="regConfirmPassword">Confirm Password *</label>
+                                                    <div class="portal-input-wrapper">
+                                                        <i class="bi bi-check2-circle portal-input-icon"></i>
+                                                        <input type="password" class="portal-input" id="regConfirmPassword"
+                                                            placeholder="Re-enter password" required oninput="checkPasswordMatch()">
+                                                        <button type="button" class="portal-password-toggle"
+                                                            onclick="togglePasswordVisibility('regConfirmPassword', this)"
+                                                            title="Toggle password view">
+                                                            <i class="bi bi-eye"></i>
+                                                        </button>
+                                                    </div>
+                                                    <div class="portal-strength-label mt-1">
+                                                        <span id="matchFeedback" class="text-secondary small">&nbsp;</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- Agreement Checkbox -->
+                                        <div class="portal-field-group mt-3 mb-4">
+                                            <label class="portal-checkbox-label">
+                                                <input type="checkbox" id="termsAgree" required>
+                                                <span>
+                                                    I confirm authorization for this plant facility and agree to MachinaCare's
+                                                    <a href="terms.html" class="portal-link" target="_blank">Terms of Service</a> &amp;
+                                                    <a href="privacy-policy.html" class="portal-link" target="_blank">Data Governance Policy</a>.
+                                                </span>
+                                            </label>
+                                        </div>
+
+                                        <!-- Submit Button -->
+                                        <button type="submit" class="btn-portal-submit" id="signupSubmitBtn">
+                                            <span>Initialize Enterprise Account</span>
+                                            <i class="bi bi-arrow-right"></i>
+                                        </button>
+
+                                        <!-- Switch to Sign In -->
+                                        <div class="portal-switch-prompt">
+                                            Already an authorized client facility?
+                                            <a href="login.html" class="portal-link ms-1">Sign In to Portal &rarr;</a>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= 03. WHY JOIN MACHINACARE? ================= -->
+            <section class="portal-benefits-section">
+                <div class="container">
+                    <div class="portal-section-header">
+                        <span class="portal-section-kicker">Strategic Operational Advantages</span>
+                        <h2 class="portal-section-title">Why Join MachinaCare?</h2>
+                        <p class="portal-section-desc">
+                            Enterprise clients gain priority access to North America's premier heavy industrial field
+                            engineering teams, turnkey machine overhauls, and predictive telemetry.
+                        </p>
+                    </div>
+
+                    <div class="portal-benefits-grid">
+                        <!-- Card 01 -->
+                        <div class="portal-benefit-card">
+                            <div class="portal-benefit-num">01</div>
+                            <h3 class="portal-benefit-heading">Access Service Enquiries</h3>
+                            <p class="portal-benefit-body">
+                                Skip the call centers. Submit detailed breakdown symptoms, CAD schematics, and equipment
+                                tags straight to our dispatch command desk for rapid review.
+                            </p>
+                            <ul class="portal-benefit-specs">
+                                <li><i class="bi bi-check2-circle"></i> Direct routing to mechanical engineering fellows</li>
+                                <li><i class="bi bi-check2-circle"></i> Priority queuing for 24/7 mobile field rigs</li>
+                                <li><i class="bi bi-check2-circle"></i> Instant quote &amp; parts authorization workflows</li>
+                            </ul>
+                        </div>
+
+                        <!-- Card 02 -->
+                        <div class="portal-benefit-card">
+                            <div class="portal-benefit-num">02</div>
+                            <h3 class="portal-benefit-heading">Connect Directly With Our Team</h3>
+                            <p class="portal-benefit-body">
+                                Receive a dedicated account engineer and named technical specialists who understand your
+                                specific plant equipment, OEM clearances, and operating tolerances.
+                            </p>
+                            <ul class="portal-benefit-specs">
+                                <li><i class="bi bi-check2-circle"></i> Dedicated Lead Mechanical Director assignment</li>
+                                <li><i class="bi bi-check2-circle"></i> ISO/IEC vibration diagnostic fellows on retainer</li>
+                                <li><i class="bi bi-check2-circle"></i> Direct Slack / Teams bridge or telephone hotline</li>
+                            </ul>
+                        </div>
+
+                        <!-- Card 03 -->
+                        <div class="portal-benefit-card">
+                            <div class="portal-benefit-num">03</div>
+                            <h3 class="portal-benefit-heading">Track Service Communication</h3>
+                            <p class="portal-benefit-body">
+                                Follow technician dispatch from departure to machine sign-off with real-time GPS tracking,
+                                live status logs, job-card approvals, and automated SLA reporting.
+                            </p>
+                            <ul class="portal-benefit-specs">
+                                <li><i class="bi bi-check2-circle"></i> Live technician telemetry &amp; on-site arrival ETAs</li>
+                                <li><i class="bi bi-check2-circle"></i> Granular breakdown root-cause audit trail</li>
+                                <li><i class="bi bi-check2-circle"></i> Real-time machine runout test verification</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= 04. EXISTING CLIENT CTA ================= -->
+            <section class="portal-assist-section">
+                <div class="container">
+                    <div class="portal-assist-banner">
+                        <div class="portal-assist-hazard"></div>
+                        <div class="row align-items-center g-4">
+                            <div class="col-lg-8">
+                                <div class="d-flex align-items-center gap-2 mb-2">
+                                    <span class="badge bg-warning text-dark fw-bold px-2 py-1">REGISTERED CLIENT FACILITIES</span>
+                                    <span class="text-white-50 small">Established Service Contracts</span>
+                                </div>
+                                <h3 class="portal-assist-heading">Already Have An Active Plant Account?</h3>
+                                <p class="portal-assist-sub">
+                                    Sign directly into your operational dashboard to review ongoing work orders, check
+                                    vibration spectrum analyses, or mobilize an emergency field engineer.
+                                </p>
+                            </div>
+                            <div class="col-lg-4 text-lg-end">
+                                <a href="login.html" class="btn btn-warning fw-bold px-4 py-3 text-dark font-rajdhani text-uppercase fs-6">
+                                    Sign In To Client Portal <i class="bi bi-arrow-right ms-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- ================= FOOTER ================= -->
+        <footer class="portal-footer">
+            <div class="container">
+                <div class="row align-items-center gy-3">
+                    <div class="col-md-6 text-center text-md-start">
+                        <p class="portal-footer-copy">
+                            &copy; 2026 MachinaCare Industrial Solutions. Mission-Critical Plant Reliability.
+                        </p>
+                    </div>
+                    <div class="col-md-6">
+                        <ul class="portal-footer-links justify-content-center justify-content-md-end">
+                            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+                            <li><a href="faq.html">Technical FAQs</a></li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/motion@latest/dist/motion.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        // OAuth Sign-Up Handler
+        function handleOAuthSignup(provider) {
+            const alertBox = document.getElementById('signupAlert');
+            const alertMsg = document.getElementById('signupAlertMsg');
+            alertBox.className = 'alert alert-info py-2 px-3 mb-3';
+            alertMsg.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span> Initializing enterprise registration with ' + provider + '...';
+            alertBox.classList.remove('d-none');
+
+            setTimeout(() => {
+                alertBox.className = 'alert alert-success py-2 px-3 mb-3';
+                alertMsg.innerHTML = '<i class="bi bi-check-circle-fill me-1"></i> Facility account initialized via ' + provider + '. Redirecting to portal...';
+                setTimeout(() => {
+                    window.location.href = 'login.html';
+                }, 1400);
+            }, 1200);
+        }
+
+        // Password Visibility Toggle
+        function togglePasswordVisibility(fieldId, btn) {
+            const field = document.getElementById(fieldId);
+            const icon = btn.querySelector('i');
+            if (field.type === 'password') {
+                field.type = 'text';
+                icon.className = 'bi bi-eye-slash';
+            } else {
+                field.type = 'password';
+                icon.className = 'bi bi-eye';
+            }
+        }
+
+        // Evaluate Password Strength
+        function evaluatePasswordStrength(password) {
+            const seg1 = document.getElementById('strSeg1');
+            const seg2 = document.getElementById('strSeg2');
+            const seg3 = document.getElementById('strSeg3');
+            const seg4 = document.getElementById('strSeg4');
+            const label = document.getElementById('strengthText');
+
+            // Reset
+            [seg1, seg2, seg3, seg4].forEach(s => s.style.backgroundColor = 'transparent');
+
+            if (!password) {
+                label.textContent = 'Enter password';
+                label.className = 'text-secondary';
+                return;
+            }
+
+            let score = 0;
+            if (password.length >= 8) score++;
+            if (/[A-Z]/.test(password) && /[a-z]/.test(password)) score++;
+            if (/[0-9]/.test(password)) score++;
+            if (/[^A-Za-z0-9]/.test(password)) score++;
+
+            if (score <= 1) {
+                seg1.style.backgroundColor = '#ef4444';
+                label.textContent = 'Weak (Needs numbers/symbols)';
+                label.className = 'text-danger fw-bold';
+            } else if (score === 2) {
+                seg1.style.backgroundColor = '#f97316';
+                seg2.style.backgroundColor = '#f97316';
+                label.textContent = 'Moderate';
+                label.className = 'text-warning fw-bold';
+            } else if (score === 3) {
+                seg1.style.backgroundColor = '#eab308';
+                seg2.style.backgroundColor = '#eab308';
+                seg3.style.backgroundColor = '#eab308';
+                label.textContent = 'Strong';
+                label.className = 'text-warning fw-bold';
+            } else {
+                seg1.style.backgroundColor = '#22c55e';
+                seg2.style.backgroundColor = '#22c55e';
+                seg3.style.backgroundColor = '#22c55e';
+                seg4.style.backgroundColor = '#22c55e';
+                label.textContent = 'Enterprise Grade (Compliant)';
+                label.className = 'text-success fw-bold';
+            }
+        }
+
+        // Check Password Match
+        function checkPasswordMatch() {
+            const pass = document.getElementById('regPassword').value;
+            const confirm = document.getElementById('regConfirmPassword').value;
+            const feedback = document.getElementById('matchFeedback');
+
+            if (!confirm) {
+                feedback.innerHTML = '&nbsp;';
+                return;
+            }
+            if (pass === confirm) {
+                feedback.innerHTML = '<span class="text-success"><i class="bi bi-check-circle-fill me-1"></i> Passwords Match</span>';
+            } else {
+                feedback.innerHTML = '<span class="text-danger"><i class="bi bi-x-circle-fill me-1"></i> Passwords do not match</span>';
+            }
+        }
+
+        // Handle Signup Submission
+        function handlePortalSignup(e) {
+            e.preventDefault();
+            const pass = document.getElementById('regPassword').value;
+            const confirm = document.getElementById('regConfirmPassword').value;
+            if (pass !== confirm) {
+                alert('Passwords do not match. Please verify your entries.');
+                return;
+            }
+
+            const btn = document.getElementById('signupSubmitBtn');
+            const alertBox = document.getElementById('signupAlert');
+            const alertMsg = document.getElementById('signupAlertMsg');
+            const company = document.getElementById('regCompany').value;
+
+            btn.disabled = true;
+            btn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span> Initializing Enterprise Account...';
+
+            setTimeout(() => {
+                btn.disabled = false;
+                btn.innerHTML = '<span>Initialize Enterprise Account</span> <i class="bi bi-arrow-right"></i>';
+                alertBox.classList.remove('d-none');
+                alertMsg.innerHTML = '<strong>Enterprise Account Provisioned!</strong> Security credentials generated for ' + company + '. Redirecting to Login...';
+
+                setTimeout(() => {
+                    window.location.href = 'login.html';
+                }, 1800);
+            }, 1400);
+        }
+    </script>
+</body>
+
+</html>

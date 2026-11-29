@@ -1,0 +1,1474 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="MachinaCare Industrial Engineering Journal - Peer-reviewed diagnostic methodologies, predictive vibration telemetry, failure analysis, and plant uptime intelligence.">
+    <title>Industrial Intelligence Journal | MachinaCare</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+        <!-- MachinaCare Brand Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <link rel="alternate icon" href="assets/images/favicon.svg">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <!-- ================= SITE HEADER ================= -->
+    <header class="site-header">
+        <div class="topline">
+            <div class="container-fluid px-3 px-xl-5 top-inner">
+                <span><i class="bi bi-telephone"></i> +1 (800) 555-0198</span>
+                <span><i class="bi bi-geo-alt"></i> Heavy Industrial Field Support // On-Site Across North
+                    America</span>
+                <span class="top-right">24/7 Rapid Breakdown Dispatch <b>●</b></span>
+            </div>
+        </div>
+        <nav class="navbar navbar-expand-xl">
+            <div class="container-fluid px-3 px-xl-5">
+                <a class="navbar-brand" href="index.html">
+                    <span class="brand-mark"><i class="bi bi-gear-fill"></i></span>
+                    <span class="brand-copy">Machina<span>Care</span><small>INDUSTRIAL SOLUTIONS</small></span>
+                </a>
+                <div class="mobile-header-tools d-flex align-items-center gap-2 me-2 d-xl-none">
+    <button class="tool-btn rtl-pill-btn direction-toggle-btn" title="Switch text direction">
+        <i class="bi bi-translate"></i> <span class="rtl-label">RTL</span>
+    </button>
+    <button class="tool-btn circle-tool theme-toggle-btn" title="Toggle theme">
+        <i class="bi bi-sun"></i>
+    </button>
+</div>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <div class="navbar-nav mx-auto">
+                        <a class="nav-link" href="index.html">Home</a>
+                        <a class="nav-link" href="home-2.html">Home 2</a>
+                        <a class="nav-link" href="about.html">About Us</a>
+                        <a class="nav-link" href="services.html">Services</a>
+                        <a class="nav-link" href="equipment.html">Equipment</a>
+                        <a class="nav-link" href="industries.html">Industries</a>
+                        <a class="nav-link active" href="blog.html">Blog</a>
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </div>
+                <div class="mobile-nav-auth d-xl-none my-3 pt-3 border-top border-secondary border-opacity-25">
+    <div class="d-flex gap-2">
+        <a href="login.html" class="btn btn-outline-warning w-50 py-2 d-flex align-items-center justify-content-center gap-2 font-rajdhani fw-bold">
+            <i class="bi bi-box-arrow-in-right"></i> Login
+        </a>
+        <a href="signup.html" class="btn btn-warning text-dark fw-bold w-50 py-2 d-flex align-items-center justify-content-center gap-2 font-rajdhani">
+            <i class="bi bi-person-plus"></i> Sign Up
+        </a>
+    </div>
+</div>
+                    <div class="nav-tools">
+                        <button class="tool-btn rtl-pill-btn" id="directionToggle" title="Switch text direction">
+                            <i class="bi bi-translate"></i> <span class="rtl-label">RTL</span>
+                        </button>
+                        <button class="tool-btn circle-tool" id="themeToggle" title="Toggle theme">
+                            <i class="bi bi-sun"></i>
+                        </button>
+                        <div class="dropdown">
+                            <button class="tool-btn circle-tool" data-bs-toggle="dropdown" aria-expanded="false"
+                                title="Account">
+                                <i class="bi bi-person"></i>
+                            </button>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li><a class="dropdown-item" href="login.html"><i class="bi bi-box-arrow-in-right"></i> Login</a></li>
+                                <li><a class="dropdown-item" href="signup.html"><i class="bi bi-person-plus"></i> Sign Up</a></li>
+                            </ul>
+                        </div>
+                        <a class="btn btn-accent nav-pill-btn d-none d-sm-inline-flex" href="contact.html">
+                            Request a Service <i class="bi bi-arrow-up-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ================= SECTION 01: HERO – THE ENGINEERING JOURNAL ================= -->
+        <section class="journal-hero position-relative d-flex align-items-center" id="journalHero">
+            <div class="journal-hero-scrim"></div>
+            <div class="journal-hero-grid-overlay"></div>
+            <div class="container position-relative z-3">
+                <div class="row align-items-center g-5">
+                    <!-- Left: Editorial Headline & Meta -->
+                    <div class="col-lg-8">
+                        <div class="journal-issue-badge mb-3" id="journalHeroBadge">
+                            <span class="badge-dot"></span>
+                            <span>MACHINACARE ENGINEERING JOURNAL // VOL. 04 &bull; QUARTERLY INTELLIGENCE</span>
+                            <span class="badge-tag">ISO 9001:2015</span>
+                        </div>
+                        <h1 class="journal-hero-title mb-3" id="journalHeroTitle">
+                            Inside the World of<br>
+                            Industrial <span class="text-yellow title-yellow-italic">Engineering.</span>
+                        </h1>
+                        <div class="hero-gold-sweep mb-4" id="journalGoldSweep"></div>
+                        <p class="journal-hero-lead mb-4" id="journalHeroLead">
+                            Peer-reviewed diagnostic methodologies, predictive telemetry audits, failure mode root-cause
+                            analyses, and field dispatches from the front lines of high-tonnage plant operations.
+                        </p>
+                        <div class="journal-meta-strip d-flex align-items-center gap-3 flex-wrap" id="journalHeroMeta">
+                            <div class="meta-item"><i class="bi bi-calendar3 text-yellow"></i> Published: Q4 2026</div>
+                            <div class="meta-sep">&bull;</div>
+                            <div class="meta-item"><i class="bi bi-journal-text text-yellow"></i> 10 Technical Briefings</div>
+                            <div class="meta-sep">&bull;</div>
+                            <div class="meta-item"><i class="bi bi-file-earmark-check text-yellow"></i> 6 Plant Case Studies</div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Vertical Technical Index -->
+                    <div class="col-lg-4 d-none d-lg-block">
+                        <div class="journal-side-index-card" id="journalSideIndex">
+                            <div class="side-index-header">
+                                <i class="bi bi-list-check text-yellow"></i>
+                                <span>ISSUE 04 // TECHNICAL INDEX</span>
+                            </div>
+                            <ul class="side-index-list">
+                                <li onclick="window.location.href='blog-detail.html?post=cryogenic-spindle'" style="cursor: pointer;">
+                                    <span class="index-num">01</span>
+                                    <div class="index-info">
+                                        <strong>Metrology &amp; Guideway Scraping</strong>
+                                        <small>Geometric tolerances to &plusmn;0.002mm</small>
+                                    </div>
+                                    <i class="bi bi-chevron-right text-yellow"></i>
+                                </li>
+                                <li onclick="window.location.href='blog-detail.html?post=turbine-resonance'" style="cursor: pointer;">
+                                    <span class="index-num">02</span>
+                                    <div class="index-info">
+                                        <strong>FFT Vibration Resonance Harmonics</strong>
+                                        <small>Micro-crack detection in high-RPM impellers</small>
+                                    </div>
+                                    <i class="bi bi-chevron-right text-yellow"></i>
+                                </li>
+                                <li onclick="window.location.href='blog-detail.html?post=cavitation-valves'" style="cursor: pointer;">
+                                    <span class="index-num">03</span>
+                                    <div class="index-info">
+                                        <strong>High-Pressure Hydraulic Proportionality</strong>
+                                        <small>Cavitation mitigation in 350-bar manifolds</small>
+                                    </div>
+                                    <i class="bi bi-chevron-right text-yellow"></i>
+                                </li>
+                                <li onclick="window.location.href='blog-detail.html?post=laser-interferometer'" style="cursor: pointer;">
+                                    <span class="index-num">04</span>
+                                    <div class="index-info">
+                                        <strong>Laser Interferometer Bed Alignment</strong>
+                                        <small>Pitch &amp; yaw calibration on 12m frames</small>
+                                    </div>
+                                    <i class="bi bi-chevron-right text-yellow"></i>
+                                </li>
+                            </ul>
+                            <a href="#latestIntel" class="side-index-explore">
+                                Explore All Technical Briefings <i class="bi bi-arrow-down"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SECTION 02: FEATURED EDITORIAL – THE BIG STORY ================= -->
+        <section class="section-pad journal-featured-section position-relative" id="featuredStory">
+            <div class="container">
+                <div class="section-head mb-4">
+                    <div class="eyebrow"><span></span> 02 // COVER STORY &bull; DEEP INVESTIGATION</div>
+                    <h2>The Featured <em>Engineering Report.</em></h2>
+                </div>
+
+                <div class="featured-editorial-wrapper rounded-4 overflow-hidden">
+                    <div class="row g-0 align-items-stretch">
+                        <!-- 60% Width Massive Image Visual -->
+                        <div class="col-lg-7 position-relative">
+                            <div class="featured-img-container h-100 position-relative">
+                                <img src="assets/images/sector-energy-power.jpg"
+                                    onerror="this.onerror=null; this.src='assets/images/hero-equipment-showcase.jpg';"
+                                    alt="High-RPM Turbine Impeller Resonance Investigation"
+                                    class="featured-editorial-img w-100 h-100 object-fit-cover">
+                                <div class="featured-img-scrim"></div>
+                                <div class="featured-floating-tag">
+                                    <i class="bi bi-lightning-charge-fill text-yellow"></i>
+                                    <span>FEATURED REPORT // LEAD ARTICLE</span>
+                                </div>
+                                <div class="featured-spec-hud">
+                                    <small>ASSET SPECIFICATION</small>
+                                    <strong>1.2 GW STEAM TURBINE &bull; ROTOR GRADE ISO 1940 G1.0</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 40% Width Narrative & Technical Findings -->
+                        <div class="col-lg-5">
+                            <div class="featured-content-panel h-100 d-flex flex-column justify-content-between">
+                                <div>
+                                    <div class="editorial-meta-tag mb-3">
+                                        <span class="discipline-badge">PREDICTIVE MAINTENANCE</span>
+                                        <span class="reading-time"><i class="bi bi-clock"></i> 12 MIN READ</span>
+                                    </div>
+                                    <h3 class="featured-article-title mb-3">
+                                        Sub-Harmonic Resonance in High-RPM Turbine Impellers: Micro-Crack Detection
+                                        Before Catastrophic Fatigue
+                                    </h3>
+                                    <p class="featured-article-excerpt text-silver mb-4">
+                                        How multi-channel FFT accelerometry and strobe laser phase alignment intercepted
+                                        a 0.042mm eccentric rotor shaft deflection across an 8,400 RPM turbine line,
+                                        eliminating an estimated $3.2M unplanned plant shutdown.
+                                    </p>
+
+                                    <!-- Key Engineering Takeaways -->
+                                    <div class="editorial-takeaways mb-4">
+                                        <div class="takeaway-item">
+                                            <i class="bi bi-check-circle-fill text-yellow"></i>
+                                            <span>Acoustic high-frequency resonance isolated 600 hours before thermal
+                                                spikes occurred.</span>
+                                        </div>
+                                        <div class="takeaway-item">
+                                            <i class="bi bi-check-circle-fill text-yellow"></i>
+                                            <span>Dynamic in-situ balance restored runout to &plusmn;0.0018mm without
+                                                casing extraction.</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Author Byline -->
+                                <div
+                                    class="featured-author-strip pt-3 border-top border-secondary border-opacity-25 d-flex align-items-center justify-content-between">
+                                    <div class="d-flex align-items-center gap-3">
+                                        <img src="assets/images/team-marcus-vance.jpg"
+                                            onerror="this.onerror=null; this.src='assets/images/hero-engineer.jpg';"
+                                            alt="Dr. Marcus Vance" class="author-avatar rounded-circle">
+                                        <div>
+                                            <h6 class="author-name mb-0">Dr. Marcus Vance</h6>
+                                            <small class="author-title text-silver">Chief Reliability Engineer</small>
+                                        </div>
+                                    </div>
+                                    <a href="blog-detail.html?post=turbine-resonance"
+                                        class="btn btn-accent nav-pill-btn btn-sm">
+                                        Read Paper <i class="bi bi-arrow-up-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SECTION 03: ENGINEERING TOPICS – EXPLORE BY DISCIPLINE ================= -->
+        <section class="journal-disciplines-section position-relative" id="disciplines">
+            <div class="container">
+                <div class="disciplines-strip-wrapper">
+                    <span class="strip-label"><i class="bi bi-funnel-fill text-yellow"></i> FILTER DISCIPLINE:</span>
+                    <div class="disciplines-nav-buttons">
+                        <button class="topic-pill-btn active" data-topic="all">
+                            <span>All Disciplines</span>
+                            <small class="topic-count">10</small>
+                        </button>
+                        <button class="topic-pill-btn" data-topic="predictive">
+                            <span>Predictive Maintenance</span>
+                            <small class="topic-count">2</small>
+                        </button>
+                        <button class="topic-pill-btn" data-topic="overhaul">
+                            <span>Machinery Overhaul</span>
+                            <small class="topic-count">2</small>
+                        </button>
+                        <button class="topic-pill-btn" data-topic="automation">
+                            <span>Industrial Automation</span>
+                            <small class="topic-count">2</small>
+                        </button>
+                        <button class="topic-pill-btn" data-topic="hydraulics">
+                            <span>Hydraulic Systems</span>
+                            <small class="topic-count">2</small>
+                        </button>
+                        <button class="topic-pill-btn" data-topic="precision">
+                            <span>Precision Engineering</span>
+                            <small class="topic-count">2</small>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Dynamic Live Filter Status Badge -->
+                <div class="blog-filter-status text-center mt-3" id="blogFilterStatus">
+                    <span class="blog-status-badge">
+                        <i class="bi bi-funnel-fill text-yellow"></i>
+                        <span id="blogFilterStatusText">Showing All 10 Engineering Briefings &bull; Select a discipline to filter</span>
+                    </span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SECTION 04: LATEST INTELLIGENCE – 10-ARTICLE EDITORIAL GRID ================= -->
+        <section class="section-pad journal-latest-section position-relative" id="latestIntel">
+            <div class="container">
+                <div class="section-head text-center mb-5">
+                    <div class="eyebrow justify-content-center"><span></span> 04 // TECHNICAL INTELLIGENCE DISPATCHES <span></span></div>
+                    <h2>Field Dispatches &amp;<br><em>Technical Whitepapers.</em></h2>
+                    <p class="text-silver mx-auto" style="max-width: 620px;">
+                        Curated peer-reviewed publications detailing real-world plant breakdowns, telemetry audits, and
+                        metrology solutions across primary industrial operations.
+                    </p>
+                </div>
+
+                <!-- Responsive 10-Article Editorial Grid -->
+                <div class="row g-4" id="blogCardsGrid">
+                    <!-- Article 01: Automation -->
+                    <div class="col-lg-4 col-md-6 blog-card-col" data-discipline="automation">
+                        <div class="journal-blog-card" onclick="window.location.href='blog-detail.html?post=robotic-backlash'">
+                            <div class="blog-card-photo-wrap">
+                                <img src="assets/images/sector-automotive-robotics.jpg"
+                                    onerror="this.src='assets/images/hero-equipment-showcase.jpg';"
+                                    alt="Harmonic Reducer Backlash Mitigation" class="blog-card-photo">
+                                <div class="blog-card-scrim"></div>
+                                <span class="blog-card-badge"><i class="bi bi-robot"></i> AUTOMATION</span>
+                                <span class="blog-card-read-time"><i class="bi bi-clock"></i> 8 Min Read</span>
+                            </div>
+                            <div class="blog-card-body">
+                                <span class="blog-card-meta">NOV 22, 2026 &bull; PROTOCOL 07</span>
+                                <h3 class="blog-card-title">Harmonic Reducer Backlash Mitigation in 6-Axis Automotive Robotic Weld Cells</h3>
+                                <p class="blog-card-desc">Comparative review of cyclic gear telemetry logs across 120 assembly line robots, preventing zero-backlash spline wear under heavy torque reversal.</p>
+                                <div class="blog-card-footer">
+                                    <div class="blog-author-wrap">
+                                        <img src="assets/images/team-david-chen.jpg" alt="David Chen" class="blog-author-avatar" onerror="this.src='assets/images/hero-engineer.jpg'">
+                                        <span class="blog-author-name">David Chen &bull; Automation</span>
+                                    </div>
+                                    <a href="blog-detail.html?post=robotic-backlash" class="blog-read-link">Read Briefing <i class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Article 02: Hydraulics -->
+                    <div class="col-lg-4 col-md-6 blog-card-col" data-discipline="hydraulics">
+                        <div class="journal-blog-card" onclick="window.location.href='blog-detail.html?post=cavitation-valves'">
+                            <div class="blog-card-photo-wrap">
+                                <img src="assets/images/sector-construction-mining.jpg"
+                                    onerror="this.src='assets/images/hero-equipment-showcase.jpg';"
+                                    alt="Cavitation Erosion in 350-Bar Manifolds" class="blog-card-photo">
+                                <div class="blog-card-scrim"></div>
+                                <span class="blog-card-badge"><i class="bi bi-water"></i> HYDRAULICS</span>
+                                <span class="blog-card-read-time"><i class="bi bi-clock"></i> 5 Min Read</span>
+                            </div>
+                            <div class="blog-card-body">
+                                <span class="blog-card-meta">NOV 18, 2026 &bull; FLUID DYNAMICS</span>
+                                <h3 class="blog-card-title">Cavitation Erosion in 350-Bar Proportional Valve Manifolds</h3>
+                                <p class="blog-card-desc">Analyzing acoustic bubble collapse signatures and hydraulic fluid de-aeration protocols in continuous high-tonnage mining and forging presses.</p>
+                                <div class="blog-card-footer">
+                                    <div class="blog-author-wrap">
+                                        <img src="assets/images/team-arthur-pendelton.jpg" alt="Arthur Pendelton" class="blog-author-avatar" onerror="this.src='assets/images/hero-engineer.jpg'">
+                                        <span class="blog-author-name">Arthur Pendelton, PE</span>
+                                    </div>
+                                    <a href="blog-detail.html?post=cavitation-valves" class="blog-read-link">Read Briefing <i class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Article 03: Precision -->
+                    <div class="col-lg-4 col-md-6 blog-card-col" data-discipline="precision">
+                        <div class="journal-blog-card" onclick="window.location.href='blog-detail.html?post=cryogenic-spindle'">
+                            <div class="blog-card-photo-wrap">
+                                <img src="assets/images/hero-equipment-showcase.jpg"
+                                    onerror="this.src='assets/images/hero-equipment-bg.jpg';"
+                                    alt="Cryogenic Spindle Shrink-Fitting" class="blog-card-photo">
+                                <div class="blog-card-scrim"></div>
+                                <span class="blog-card-badge"><i class="bi bi-bullseye"></i> PRECISION</span>
+                                <span class="blog-card-read-time"><i class="bi bi-clock"></i> 7 Min Read</span>
+                            </div>
+                            <div class="blog-card-body">
+                                <span class="blog-card-meta">NOV 12, 2026 &bull; METROLOGY</span>
+                                <h3 class="blog-card-title">Cryogenic Spindle Shrink-Fitting: Restoring Runout to &plusmn;0.002mm</h3>
+                                <p class="blog-card-desc">Step-by-step thermal sleeve contraction procedures for heavy 5-axis CNC machining centers without thermal distortion or bearing raceway stress.</p>
+                                <div class="blog-card-footer">
+                                    <div class="blog-author-wrap">
+                                        <img src="assets/images/team-elena-rostova.jpg" alt="Elena Rostova" class="blog-author-avatar" onerror="this.src='assets/images/hero-engineer.jpg'">
+                                        <span class="blog-author-name">Elena Rostova, PE</span>
+                                    </div>
+                                    <a href="blog-detail.html?post=cryogenic-spindle" class="blog-read-link">Read Briefing <i class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Article 04: Predictive -->
+                    <div class="col-lg-4 col-md-6 blog-card-col" data-discipline="predictive">
+                        <div class="journal-blog-card" onclick="window.location.href='blog-detail.html?post=turbine-resonance'">
+                            <div class="blog-card-photo-wrap">
+                                <img src="assets/images/sector-energy-power.jpg"
+                                    onerror="this.src='assets/images/hero-equipment-showcase.jpg';"
+                                    alt="Sub-Harmonic FFT Resonance" class="blog-card-photo">
+                                <div class="blog-card-scrim"></div>
+                                <span class="blog-card-badge"><i class="bi bi-activity"></i> PREDICTIVE</span>
+                                <span class="blog-card-read-time"><i class="bi bi-clock"></i> 12 Min Read</span>
+                            </div>
+                            <div class="blog-card-body">
+                                <span class="blog-card-meta">NOV 24, 2026 &bull; FFT SPECTRUM</span>
+                                <h3 class="blog-card-title">Sub-Harmonic FFT Resonance in 8,400 RPM Turbine Impellers</h3>
+                                <p class="blog-card-desc">Multi-channel accelerometry and strobe laser phase alignment resolving 0.042mm eccentric rotor shaft deflection before catastrophic high-cycle fatigue.</p>
+                                <div class="blog-card-footer">
+                                    <div class="blog-author-wrap">
+                                        <img src="assets/images/team-marcus-vance.jpg" alt="Dr. Marcus Vance" class="blog-author-avatar" onerror="this.src='assets/images/hero-engineer.jpg'">
+                                        <span class="blog-author-name">Dr. Marcus Vance</span>
+                                    </div>
+                                    <a href="blog-detail.html?post=turbine-resonance" class="blog-read-link">Read Briefing <i class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Article 05: Overhaul -->
+                    <div class="col-lg-4 col-md-6 blog-card-col" data-discipline="overhaul">
+                        <div class="journal-blog-card" onclick="window.location.href='blog-detail.html?post=laser-interferometer'">
+                            <div class="blog-card-photo-wrap">
+                                <img src="assets/images/industrial-repair-overhead.jpg"
+                                    onerror="this.src='assets/images/hero-equipment-showcase.jpg';"
+                                    alt="Laser Interferometer Calibration" class="blog-card-photo">
+                                <div class="blog-card-scrim"></div>
+                                <span class="blog-card-badge"><i class="bi bi-tools"></i> OVERHAUL</span>
+                                <span class="blog-card-read-time"><i class="bi bi-clock"></i> 10 Min Read</span>
+                            </div>
+                            <div class="blog-card-body">
+                                <span class="blog-card-meta">NOV 05, 2026 &bull; BED ALIGNMENT</span>
+                                <h3 class="blog-card-title">Laser Interferometer Pitch &amp; Yaw Calibration on 12-Meter Machine Beds</h3>
+                                <p class="blog-card-desc">Correcting cumulative Abbe error and foundation thermal distortion on heavy gantry milling frames using high-resolution dual-axis optical sensors.</p>
+                                <div class="blog-card-footer">
+                                    <div class="blog-author-wrap">
+                                        <img src="assets/images/team-marcus-vance.jpg" alt="Dr. Marcus Vance" class="blog-author-avatar" onerror="this.src='assets/images/hero-engineer.jpg'">
+                                        <span class="blog-author-name">Dr. Marcus Vance</span>
+                                    </div>
+                                    <a href="blog-detail.html?post=laser-interferometer" class="blog-read-link">Read Briefing <i class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Article 06: Predictive -->
+                    <div class="col-lg-4 col-md-6 blog-card-col" data-discipline="predictive">
+                        <div class="journal-blog-card" onclick="window.location.href='blog-detail.html?post=oil-cleanliness'">
+                            <div class="blog-card-photo-wrap">
+                                <img src="assets/images/industrial-repair-multimeter.jpg"
+                                    onerror="this.src='assets/images/hero-equipment-showcase.jpg';"
+                                    alt="ISO 4406 Oil Cleanliness Standards" class="blog-card-photo">
+                                <div class="blog-card-scrim"></div>
+                                <span class="blog-card-badge"><i class="bi bi-droplet-half"></i> PREDICTIVE</span>
+                                <span class="blog-card-read-time"><i class="bi bi-clock"></i> 6 Min Read</span>
+                            </div>
+                            <div class="blog-card-body">
+                                <span class="blog-card-meta">OCT 28, 2026 &bull; TRIBOLOGY</span>
+                                <h3 class="blog-card-title">ISO 4406 Oil Cleanliness Standards in Stamping Press Lubrication</h3>
+                                <p class="blog-card-desc">Spectrometric ferrous debris profiling and continuous multi-stage centrifuge filtration to eliminate hydraulic cylinder scoring in 2,500T presses.</p>
+                                <div class="blog-card-footer">
+                                    <div class="blog-author-wrap">
+                                        <img src="assets/images/team-arthur-pendelton.jpg" alt="Arthur Pendelton" class="blog-author-avatar" onerror="this.src='assets/images/hero-engineer.jpg'">
+                                        <span class="blog-author-name">Arthur Pendelton, PE</span>
+                                    </div>
+                                    <a href="blog-detail.html?post=oil-cleanliness" class="blog-read-link">Read Briefing <i class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Article 07: Automation -->
+                    <div class="col-lg-4 col-md-6 blog-card-col" data-discipline="automation">
+                        <div class="journal-blog-card" onclick="window.location.href='blog-detail.html?post=servo-tuning'">
+                            <div class="blog-card-photo-wrap">
+                                <img src="assets/images/High-Tech Industrial Manufacturing Banner.png"
+                                    onerror="this.src='assets/images/sector-automotive-robotics.jpg';"
+                                    alt="PLC Servo Tuning" class="blog-card-photo">
+                                <div class="blog-card-scrim"></div>
+                                <span class="blog-card-badge"><i class="bi bi-cpu"></i> AUTOMATION</span>
+                                <span class="blog-card-read-time"><i class="bi bi-clock"></i> 9 Min Read</span>
+                            </div>
+                            <div class="blog-card-body">
+                                <span class="blog-card-meta">OCT 15, 2026 &bull; CONTROL SYSTEMS</span>
+                                <h3 class="blog-card-title">PLC Servo Tuning to Eliminate Resonant Chatter in High-Speed Milling</h3>
+                                <p class="blog-card-desc">Bode plot frequency analysis and adaptive notch filter implementation for aerospace titanium blisk and turbine contour machining centers.</p>
+                                <div class="blog-card-footer">
+                                    <div class="blog-author-wrap">
+                                        <img src="assets/images/team-david-chen.jpg" alt="David Chen" class="blog-author-avatar" onerror="this.src='assets/images/hero-engineer.jpg'">
+                                        <span class="blog-author-name">David Chen &bull; Mechatronics</span>
+                                    </div>
+                                    <a href="blog-detail.html?post=servo-tuning" class="blog-read-link">Read Briefing <i class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Article 08: Overhaul -->
+                    <div class="col-lg-4 col-md-6 blog-card-col" data-discipline="overhaul">
+                        <div class="journal-blog-card" onclick="window.location.href='blog-detail.html?post=turcite-scraping'">
+                            <div class="blog-card-photo-wrap">
+                                <img src="assets/images/industrial-repair-inspector.jpg"
+                                    onerror="this.src='assets/images/hero-equipment-showcase.jpg';"
+                                    alt="Turcite-B Hand Scraping" class="blog-card-photo">
+                                <div class="blog-card-scrim"></div>
+                                <span class="blog-card-badge"><i class="bi bi-gear-wide"></i> OVERHAUL</span>
+                                <span class="blog-card-read-time"><i class="bi bi-clock"></i> 11 Min Read</span>
+                            </div>
+                            <div class="blog-card-body">
+                                <span class="blog-card-meta">OCT 02, 2026 &bull; HAND METROLOGY</span>
+                                <h3 class="blog-card-title">Turcite-B Way Liner Application and Hand Scraping Procedures</h3>
+                                <p class="blog-card-desc">Achieving 25 contact points per square inch on precision cast-iron machine ways for heavy lathe saddles, eliminating stick-slip friction completely.</p>
+                                <div class="blog-card-footer">
+                                    <div class="blog-author-wrap">
+                                        <img src="assets/images/team-elena-rostova.jpg" alt="Elena Rostova" class="blog-author-avatar" onerror="this.src='assets/images/hero-engineer.jpg'">
+                                        <span class="blog-author-name">Elena Rostova, PE</span>
+                                    </div>
+                                    <a href="blog-detail.html?post=turcite-scraping" class="blog-read-link">Read Briefing <i class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Article 09: Hydraulics -->
+                    <div class="col-lg-4 col-md-6 blog-card-col" data-discipline="hydraulics">
+                        <div class="journal-blog-card" onclick="window.location.href='blog-detail.html?post=cavitation-valves'">
+                            <div class="blog-card-photo-wrap">
+                                <img src="assets/images/hero-equipment-bg.jpg"
+                                    onerror="this.src='assets/images/sector-construction-mining.jpg';"
+                                    alt="Proportional Servo Valve Rebuild" class="blog-card-photo">
+                                <div class="blog-card-scrim"></div>
+                                <span class="blog-card-badge"><i class="bi bi-speedometer2"></i> HYDRAULICS</span>
+                                <span class="blog-card-read-time"><i class="bi bi-clock"></i> 8 Min Read</span>
+                            </div>
+                            <div class="blog-card-body">
+                                <span class="blog-card-meta">SEP 20, 2026 &bull; SERVO CALIBRATION</span>
+                                <h3 class="blog-card-title">Proportional Servo Valve Rebuilding &amp; LVDT Zero-Overlap Alignment</h3>
+                                <p class="blog-card-desc">Micron-honed spool sleeve matching, sub-millivolt linear differential transducer zeroing, and dynamic step-response verification for stamping presses.</p>
+                                <div class="blog-card-footer">
+                                    <div class="blog-author-wrap">
+                                        <img src="assets/images/team-arthur-pendelton.jpg" alt="Arthur Pendelton" class="blog-author-avatar" onerror="this.src='assets/images/hero-engineer.jpg'">
+                                        <span class="blog-author-name">Arthur Pendelton, PE</span>
+                                    </div>
+                                    <a href="blog-detail.html?post=cavitation-valves" class="blog-read-link">Read Briefing <i class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Article 10: Precision -->
+                    <div class="col-lg-4 col-md-6 blog-card-col" data-discipline="precision">
+                        <div class="journal-blog-card" onclick="window.location.href='blog-detail.html?post=cryogenic-spindle'">
+                            <div class="blog-card-photo-wrap">
+                                <img src="assets/images/industries-hero-gemini.jpg"
+                                    onerror="this.src='assets/images/hero-equipment-showcase.jpg';"
+                                    alt="Optical Scale Thermal Compensation" class="blog-card-photo">
+                                <div class="blog-card-scrim"></div>
+                                <span class="blog-card-badge"><i class="bi bi-compass"></i> PRECISION</span>
+                                <span class="blog-card-read-time"><i class="bi bi-clock"></i> 8 Min Read</span>
+                            </div>
+                            <div class="blog-card-body">
+                                <span class="blog-card-meta">SEP 04, 2026 &bull; KINEMATIC DRIFT</span>
+                                <h3 class="blog-card-title">Optical Linear Scale Thermal Compensation in 5-Axis Gantry Mills</h3>
+                                <p class="blog-card-desc">Real-time CTE temperature probe feedback integration for maintaining sub-micron accuracy over continuous 24-hour manufacturing cycles.</p>
+                                <div class="blog-card-footer">
+                                    <div class="blog-author-wrap">
+                                        <img src="assets/images/team-elena-rostova.jpg" alt="Elena Rostova" class="blog-author-avatar" onerror="this.src='assets/images/hero-engineer.jpg'">
+                                        <span class="blog-author-name">Elena Rostova, PE</span>
+                                    </div>
+                                    <a href="blog-detail.html?post=cryogenic-spindle" class="blog-read-link">Read Briefing <i class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SECTION 05: INDUSTRY INSIGHTS – FULL-WIDTH VISUAL FEATURE ================= -->
+        <section class="journal-visual-feature-section position-relative" id="industryInsights">
+            <div class="visual-feature-scrim"></div>
+            <div class="visual-feature-grid-lines"></div>
+            <div class="container position-relative z-3">
+                <div class="text-center max-w-750 mx-auto mb-5">
+                    <div class="eyebrow justify-content-center text-yellow mb-3">
+                        <span></span> 05 // MACRO-INDUSTRIAL PERSPECTIVE <span></span>
+                    </div>
+                    <h2 class="visual-feature-headline text-white mb-4">
+                        Beyond the Factory Floor.<br>
+                        <em>Engineering Intelligence in Numbers.</em>
+                    </h2>
+                    <p class="text-silver lead-text mx-auto" style="max-width: 680px;">
+                        Data aggregated from over 480 continuous industrial sites monitored under MachinaCare telemetry
+                        networks across North America throughout 2026.
+                    </p>
+                </div>
+
+                <!-- 3 Editorial Insight Metrics -->
+                <div class="row g-4 justify-content-center">
+                    <div class="col-md-4">
+                        <div class="insight-stat-card text-center p-4 rounded-4">
+                            <span class="stat-index-badge">METRIC 01</span>
+                            <div class="insight-stat-number text-yellow">-68%</div>
+                            <h4 class="insight-stat-title text-white">Unplanned Plant Outages</h4>
+                            <p class="insight-stat-desc mb-3">
+                                Reductions in catastrophic machinery stoppages across high-tonnage rolling mills and
+                                stamping plants using predictive FFT vibration schedules.
+                            </p>
+                            <div class="stat-progress-bar">
+                                <div class="progress-fill" style="width: 68%;"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="insight-stat-card text-center p-4 rounded-4">
+                            <span class="stat-index-badge">METRIC 02</span>
+                            <div class="insight-stat-number text-yellow">4.2x</div>
+                            <h4 class="insight-stat-title text-white">Bearing MTBF Extension</h4>
+                            <p class="insight-stat-desc mb-3">
+                                Mean operational lifespan multiplier achieved via continuous particulate laser
+                                spectroscopy and micro-viscosity lubrication control.
+                            </p>
+                            <div class="stat-progress-bar">
+                                <div class="progress-fill" style="width: 84%;"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="insight-stat-card text-center p-4 rounded-4">
+                            <span class="stat-index-badge">METRIC 03</span>
+                            <div class="insight-stat-number text-yellow">$1.4M</div>
+                            <h4 class="insight-stat-title text-white">Annual CapEx Saved / Site</h4>
+                            <p class="insight-stat-desc mb-3">
+                                Average machine replacement capital expenditure avoided per plant facility through
+                                precision in-situ geometry scraping and spindle refurbishments.
+                            </p>
+                            <div class="stat-progress-bar">
+                                <div class="progress-fill" style="width: 92%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SECTION 06: TECHNICAL BREAKDOWN – INSIDE THE MACHINE ================= -->
+        <section class="section-pad journal-anatomy-section position-relative" id="technicalBreakdown">
+            <div class="container">
+                <div class="section-head mb-5">
+                    <div class="eyebrow"><span></span> 06 // TECHNICAL ANATOMY &bull; FAILURE ANALYSIS</div>
+                    <h2>Inside the Machine: <em>High-Speed Spindle Core Anatomy.</em></h2>
+                    <p class="text-silver">
+                        Hover over interactive blueprint inspection pins to reveal failure modes, tolerances, and
+                        calibration procedures on 18,000 RPM precision milling spindles.
+                    </p>
+                </div>
+
+                <div class="row align-items-center g-5">
+                    <!-- Left: Interactive CAD Schematic Diagram -->
+                    <div class="col-lg-7">
+                        <div class="anatomy-cad-frame position-relative rounded-4 overflow-hidden">
+                            <img src="assets/images/hero-equipment-bg.jpg"
+                                onerror="this.onerror=null; this.src='assets/images/hero-equipment-showcase.jpg';"
+                                alt="High-Precision CNC Spindle Anatomy"
+                                class="w-100 h-100 object-fit-cover cad-blueprint-img">
+                            <div class="cad-grid-scrim"></div>
+
+                            <!-- Hotspot Callouts -->
+                            <div class="cad-pin pin-1 active" style="top: 28%; left: 32%;"
+                                data-title="Hybrid Ceramic Angular Contact Bearings"
+                                data-spec="Tolerance: ABEC-9 &bull; Preload: 850 N &bull; Contact Angle: 15°">
+                                <span class="pin-pulse"></span>
+                                <span class="pin-core">01</span>
+                            </div>
+                            <div class="cad-pin pin-2" style="top: 48%; left: 52%;"
+                                data-title="Dynamic Synchronous Rotor Core"
+                                data-spec="Balance: ISO 1940 Grade 0.4 &bull; Max Deflection: &lt; 0.001mm">
+                                <span class="pin-pulse"></span>
+                                <span class="pin-core">02</span>
+                            </div>
+                            <div class="cad-pin pin-3" style="top: 36%; right: 24%;"
+                                data-title="Triple Labyrinth Air Purge Seal"
+                                data-spec="Barrier Pressure: 1.8 Bar &bull; Particle Ingress: IP65 Spec">
+                                <span class="pin-pulse"></span>
+                                <span class="pin-core">03</span>
+                            </div>
+                            <div class="cad-pin pin-4" style="bottom: 24%; left: 42%;"
+                                data-title="Piezoelectric Vibration Accelerometer"
+                                data-spec="Frequency Range: 10 Hz – 15 kHz &bull; Telemetry SLA: Real-Time">
+                                <span class="pin-pulse"></span>
+                                <span class="pin-core">04</span>
+                            </div>
+
+                            <!-- Live Hotspot Display Card Overlay -->
+                            <div class="cad-active-spec-card position-absolute" id="cadActiveCard">
+                                <div class="spec-pin-tag"><i class="bi bi-crosshair text-yellow"></i> PIN 01
+                                    SPECIFICATION</div>
+                                <h5 class="spec-pin-title text-white mb-1" id="cadTitle">Hybrid Ceramic Angular Contact
+                                    Bearings</h5>
+                                <p class="spec-pin-detail text-yellow mb-0" id="cadSpec">Tolerance: ABEC-9 &bull;
+                                    Preload: 850 N &bull; Contact Angle: 15°</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Technical Editorial Tabs -->
+                    <div class="col-lg-5">
+                        <div class="anatomy-editorial-panel p-4 p-xl-5 rounded-4">
+                            <div class="editorial-badge mb-3"><i class="bi bi-tools text-yellow"></i> ROOT-CAUSE
+                                METROLOGY</div>
+                            <h3 class="anatomy-title mb-4">Mechanics of High-Frequency Spindle Bearing Degradation</h3>
+
+                            <div class="anatomy-step-block mb-3 pb-3 border-bottom border-secondary border-opacity-25">
+                                <div class="step-num text-yellow">STEP 01 // SUB-SURFACE FATIGUE INCEPTION</div>
+                                <p class="step-text mb-0">
+                                    Microscopic cyclic shear stress generates subsurface micro-cracks before any visible
+                                    spalling occurs on inner bearing raceways.
+                                </p>
+                            </div>
+
+                            <div class="anatomy-step-block mb-3 pb-3 border-bottom border-secondary border-opacity-25">
+                                <div class="step-num text-yellow">STEP 02 // HARMONIC SIDEBAND EMISSION</div>
+                                <p class="step-text mb-0">
+                                    As defects propagate, BPFI (Ball Pass Frequency Inner Ring) sidebands appear in the
+                                    4 kHz to 8 kHz spectrum during FFT demodulation.
+                                </p>
+                            </div>
+
+                            <div class="anatomy-step-block mb-4">
+                                <div class="step-num text-yellow">STEP 03 // LASER INTERFEROMETER COMPENSATION</div>
+                                <p class="step-text mb-0">
+                                    Full overhaul restores dynamic runout below 0.002mm using precision cryogenic collar
+                                    fitting and multi-plane dynamic balancing.
+                                </p>
+                            </div>
+
+                            <a href="#journalArchive"
+                                class="btn btn-accent nav-pill-btn w-100 text-center justify-content-center">
+                                Download Complete Anatomy PDF <i class="bi bi-file-earmark-pdf"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SECTION 07: EXPERT PERSPECTIVES – VOICES FROM THE FIELD ================= -->
+        <section class="section-pad journal-voices-section position-relative" id="expertVoices">
+            <div class="container">
+                <div class="section-head text-center mx-auto mb-5" style="max-width: 680px;">
+                    <div class="eyebrow justify-content-center"><span></span> 07 // FIELD LEADERSHIP &bull; EXPERT
+                        PERSPECTIVES <span></span></div>
+                    <h2>Voices from the <em>Engineering Frontline.</em></h2>
+                    <p class="text-silver">
+                        Insights, operational philosophies, and metrology standards from senior certified mechanical
+                        fellows directing our national emergency dispatch crews.
+                    </p>
+                </div>
+
+                <div class="row g-4">
+                    <!-- Quote 1: Dr. Marcus Vance -->
+                    <div class="col-lg-4">
+                        <div class="voice-card h-100 p-4 p-xl-5 rounded-4 d-flex flex-column justify-content-between">
+                            <div>
+                                <div class="voice-quote-icon text-yellow mb-3"><i class="bi bi-quote"></i></div>
+                                <p class="voice-quote-text mb-4">
+                                    "A machine never breaks down without warning. It communicates through sub-audible
+                                    acoustic friction and subtle thermal gradients months before catastrophic seizure.
+                                    Our job is to listen with aerospace-grade instrumentation."
+                                </p>
+                            </div>
+                            <div
+                                class="voice-author-info d-flex align-items-center gap-3 pt-3 border-top border-secondary border-opacity-25">
+                                <img src="assets/images/team-marcus-vance.jpg"
+                                    onerror="this.onerror=null; this.src='assets/images/hero-engineer.jpg';"
+                                    alt="Dr. Marcus Vance" class="voice-avatar rounded-circle">
+                                <div>
+                                    <h5 class="voice-name mb-0">Dr. Marcus Vance</h5>
+                                    <small class="voice-role d-block">Chief Reliability Engineer</small>
+                                    <span class="d-block voice-exp">24 Yrs Heavy Industrial Fieldwork</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quote 2: Elena Rostova -->
+                    <div class="col-lg-4">
+                        <div class="voice-card h-100 p-4 p-xl-5 rounded-4 d-flex flex-column justify-content-between">
+                            <div>
+                                <div class="voice-quote-icon text-yellow mb-3"><i class="bi bi-quote"></i></div>
+                                <p class="voice-quote-text mb-4">
+                                    "Vibration analysis isn't about collecting massive datasets—it's about isolating the
+                                    precise spectral harmonic that distinguishes normal operational baseline from
+                                    micro-spalling in high-load angular contact bearings."
+                                </p>
+                            </div>
+                            <div
+                                class="voice-author-info d-flex align-items-center gap-3 pt-3 border-top border-secondary border-opacity-25">
+                                <img src="assets/images/team-elena-rostova.jpg"
+                                    onerror="this.onerror=null; this.src='assets/images/hero-engineer.jpg';"
+                                    alt="Elena Rostova, PE" class="voice-avatar rounded-circle">
+                                <div>
+                                    <h5 class="voice-name mb-0">Elena Rostova, PE</h5>
+                                    <small class="voice-role d-block">Head of Predictive Vibration</small>
+                                    <span class="d-block voice-exp">ISO 18436-2 Category IV Fellow</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quote 3: David Chen -->
+                    <div class="col-lg-4">
+                        <div class="voice-card h-100 p-4 p-xl-5 rounded-4 d-flex flex-column justify-content-between">
+                            <div>
+                                <div class="voice-quote-icon text-yellow mb-3"><i class="bi bi-quote"></i></div>
+                                <p class="voice-quote-text mb-4">
+                                    "When modern PLC controllers communicate directly with sub-micron laser sensors in
+                                    real time, you don't merely predict failure—you engineer dynamic, self-calibrating
+                                    mechanical endurance into every duty cycle."
+                                </p>
+                            </div>
+                            <div
+                                class="voice-author-info d-flex align-items-center gap-3 pt-3 border-top border-secondary border-opacity-25">
+                                <img src="assets/images/team-david-chen.jpg"
+                                    onerror="this.onerror=null; this.src='assets/images/hero-engineer.jpg';"
+                                    alt="David Chen" class="voice-avatar rounded-circle">
+                                <div>
+                                    <h5 class="voice-name mb-0">David Chen</h5>
+                                    <small class="voice-role d-block">Lead Mechatronics Specialist</small>
+                                    <span class="d-block voice-exp">16 Yrs Robotics &amp; CNC Integration</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SECTION 08: CASE STUDY SPOTLIGHT ================= -->
+        <section class="section-pad journal-casestudy-section position-relative" id="caseStudy">
+            <div class="container">
+                <div class="casestudy-banner p-4 p-xl-5 rounded-4 position-relative overflow-hidden">
+                    <div class="casestudy-bg-pattern"></div>
+                    <div class="row align-items-center g-5 position-relative z-2">
+                        <div class="col-lg-6">
+                            <div class="eyebrow text-yellow mb-2"><span></span> 08 // CASE STUDY SPOTLIGHT &bull; METSO
+                                STEEL MILL</div>
+                            <h2 class="casestudy-title text-white mb-3">
+                                From Production Downtime to <em>Operational Recovery.</em>
+                            </h2>
+                            <p class="casestudy-intro mb-4">
+                                In October 2026, an 800-ton continuous steel slab rolling mill experienced acute pinion
+                                stand vibration exceeding 4.8 mm/s velocity. MachinaCare’s mobile emergency triage unit
+                                deployed within 42 minutes.
+                            </p>
+
+                            <!-- Metric Badges Strip -->
+                            <div class="d-flex align-items-center gap-3 flex-wrap mb-4">
+                                <div class="case-metric-box">
+                                    <span class="text-yellow font-rajdhani fw-bold fs-4">&lt; 42 Mins</span>
+                                    <small class="text-silver d-block">On-Site Dispatch</small>
+                                </div>
+                                <div class="case-metric-box">
+                                    <span class="text-yellow font-rajdhani fw-bold fs-4">0.42 mm/s</span>
+                                    <small class="text-silver d-block">Final Calibrated Vibration</small>
+                                </div>
+                                <div class="case-metric-box">
+                                    <span class="text-yellow font-rajdhani fw-bold fs-4">$1.2M Saved</span>
+                                    <small class="text-silver d-block">Avoided Plant Scrap</small>
+                                </div>
+                            </div>
+
+                            <a href="contact.html" class="btn btn-accent nav-pill-btn">
+                                Request Engineering Case File <i class="bi bi-file-earmark-text"></i>
+                            </a>
+                        </div>
+
+                        <!-- Right: 3-Phase Problem-to-Solution Timeline -->
+                        <div class="col-lg-6">
+                            <div class="casestudy-timeline-wrap p-4 rounded-4">
+                                <div
+                                    class="timeline-phase-item mb-4 pb-3 border-bottom border-secondary border-opacity-25">
+                                    <div class="phase-badge text-yellow"><i class="bi bi-exclamation-triangle-fill"></i>
+                                        PHASE 01 // CRITICAL CHALLENGE</div>
+                                    <h5 class="text-white mt-1 mb-2">Pinion Gear Mesh Frequency Resonance</h5>
+                                    <p class="small mb-0">Severe harmonic vibration caused surface
+                                        micro-pitting across primary helical teeth, threatening catastrophic mill stall
+                                        costing $180,000 per idle shift.</p>
+                                </div>
+
+                                <div
+                                    class="timeline-phase-item mb-4 pb-3 border-bottom border-secondary border-opacity-25">
+                                    <div class="phase-badge text-yellow"><i class="bi bi-cpu-fill"></i> PHASE 02 //
+                                        FIELD INTERVENTION</div>
+                                    <h5 class="text-white mt-1 mb-2">In-Situ Multi-Plane Dynamic Balancing</h5>
+                                    <p class="small mb-0">Mobile technicians deployed portable triaxial
+                                        accelerometer arrays, isolated high-speed shaft unbalance, and corrected angular
+                                        preload in 6.5 continuous operating hours.</p>
+                                </div>
+
+                                <div class="timeline-phase-item">
+                                    <div class="phase-badge text-yellow"><i class="bi bi-check-circle-fill"></i> PHASE
+                                        03 // VERIFIED OUTCOME</div>
+                                    <h5 class="text-white mt-1 mb-2">91% Harmonic Vibration Reduction</h5>
+                                    <p class="small mb-0">Vibration velocity dropped from 4.8 mm/s to 0.42
+                                        mm/s. Formal ISO 10816-3 certificate issued; plant restored to 100% capacity
+                                        with zero secondary defects.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SECTION 09: JOURNAL ARCHIVE – BROWSE ALL ARTICLES ================= -->
+        <section class="section-pad journal-archive-section position-relative" id="journalArchive">
+            <div class="container">
+                <div class="section-head d-flex justify-content-between align-items-end flex-wrap gap-3 mb-5">
+                    <div>
+                        <div class="eyebrow"><span></span> 09 // COMPLETE ARCHIVE &bull; SEARCHABLE REPOSITORY</div>
+                        <h2>The Technical <em>Intelligence Archive.</em></h2>
+                    </div>
+                    <!-- Live Search Field -->
+                    <div class="archive-search-wrapper">
+                        <i class="bi bi-search text-yellow"></i>
+                        <input type="text" id="journalSearchInput"
+                            placeholder="Search title, discipline, author, or keyword..." class="archive-search-input">
+                    </div>
+                </div>
+
+                <!-- Category Filters Strip -->
+                <div class="archive-filter-strip d-flex align-items-center gap-2 flex-wrap mb-4">
+                    <button class="archive-cat-btn active" data-filter="all">All Disciplines (10)</button>
+                    <button class="archive-cat-btn" data-filter="predictive">Predictive Maintenance</button>
+                    <button class="archive-cat-btn" data-filter="overhaul">Machinery Overhaul</button>
+                    <button class="archive-cat-btn" data-filter="automation">Automation</button>
+                    <button class="archive-cat-btn" data-filter="hydraulics">Hydraulics</button>
+                    <button class="archive-cat-btn" data-filter="precision">Precision Engineering</button>
+                </div>
+
+                <!-- Compact Editorial Rows -->
+                <div class="journal-articles-list" id="journalArticlesList">
+                    <!-- Row 1 -->
+                    <article class="archive-article-row p-4 rounded-3 mb-3" data-category="predictive"
+                        data-slug="turbine-resonance" data-title="Sub-Harmonic Resonance in High-RPM Turbine Impellers"
+                        data-author="Dr. Marcus Vance">
+                        <div class="row align-items-center g-3">
+                            <div class="col-md-2 col-xl-2">
+                                <span class="row-date d-block">NOV 24, 2026</span>
+                                <span class="row-cat-pill">PREDICTIVE</span>
+                            </div>
+                            <div class="col-md-7 col-xl-7">
+                                <h4 class="row-title mb-1"><a href="blog-detail.html?post=turbine-resonance"
+                                        class="text-inherit">Sub-Harmonic Resonance in High-RPM Turbine Impellers:
+                                        Micro-Crack Detection</a></h4>
+                                <p class="row-excerpt text-silver mb-0">Multi-channel FFT accelerometry and strobe laser
+                                    phase alignment resolving 0.042mm eccentric rotor shaft deflection.</p>
+                            </div>
+                            <div class="col-md-3 col-xl-3 text-md-end">
+                                <span class="row-author d-block text-silver small">Dr. Marcus Vance &bull; 12 min</span>
+                                <a href="blog-detail.html?post=turbine-resonance"
+                                    class="row-link text-yellow fw-bold">Read Briefing <i
+                                        class="bi bi-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Row 2 -->
+                    <article class="archive-article-row p-4 rounded-3 mb-3" data-category="automation"
+                        data-slug="robotic-backlash"
+                        data-title="Harmonic Reducer Backlash Mitigation in 6-Axis Robotic Weld Cells"
+                        data-author="David Chen">
+                        <div class="row align-items-center g-3">
+                            <div class="col-md-2 col-xl-2">
+                                <span class="row-date d-block">NOV 22, 2026</span>
+                                <span class="row-cat-pill">AUTOMATION</span>
+                            </div>
+                            <div class="col-md-7 col-xl-7">
+                                <h4 class="row-title mb-1"><a href="blog-detail.html?post=robotic-backlash"
+                                        class="text-inherit">Harmonic Reducer Backlash Mitigation in 6-Axis Automotive
+                                        Robotic Weld Cells</a></h4>
+                                <p class="row-excerpt text-silver mb-0">Telemetry logs across 120 assembly line robots
+                                    preventing zero-backlash spline wear under heavy torque reversal.</p>
+                            </div>
+                            <div class="col-md-3 col-xl-3 text-md-end">
+                                <span class="row-author d-block text-silver small">David Chen &bull; 8 min</span>
+                                <a href="blog-detail.html?post=robotic-backlash"
+                                    class="row-link text-yellow fw-bold">Read Briefing <i
+                                        class="bi bi-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Row 3 -->
+                    <article class="archive-article-row p-4 rounded-3 mb-3" data-category="hydraulics"
+                        data-slug="cavitation-valves"
+                        data-title="Cavitation Erosion in 350-Bar Proportional Valve Manifolds"
+                        data-author="Arthur Pendelton">
+                        <div class="row align-items-center g-3">
+                            <div class="col-md-2 col-xl-2">
+                                <span class="row-date d-block">NOV 18, 2026</span>
+                                <span class="row-cat-pill">HYDRAULICS</span>
+                            </div>
+                            <div class="col-md-7 col-xl-7">
+                                <h4 class="row-title mb-1"><a href="blog-detail.html?post=cavitation-valves"
+                                        class="text-inherit">Cavitation Erosion in 350-Bar Proportional Valve Manifolds:
+                                        Diagnostic Protocols</a></h4>
+                                <p class="row-excerpt text-silver mb-0">Acoustic bubble collapse signatures and
+                                    hydraulic fluid de-aeration protocols in continuous mining presses.</p>
+                            </div>
+                            <div class="col-md-3 col-xl-3 text-md-end">
+                                <span class="row-author d-block text-silver small">Arthur Pendelton, PE &bull; 5
+                                    min</span>
+                                <a href="blog-detail.html?post=cavitation-valves"
+                                    class="row-link text-yellow fw-bold">Read Briefing <i
+                                        class="bi bi-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Row 4 -->
+                    <article class="archive-article-row p-4 rounded-3 mb-3" data-category="precision"
+                        data-slug="cryogenic-spindle"
+                        data-title="Cryogenic Spindle Shrink-Fitting: Restoring Runout to Under 2 Microns"
+                        data-author="Elena Rostova">
+                        <div class="row align-items-center g-3">
+                            <div class="col-md-2 col-xl-2">
+                                <span class="row-date d-block">NOV 12, 2026</span>
+                                <span class="row-cat-pill">PRECISION</span>
+                            </div>
+                            <div class="col-md-7 col-xl-7">
+                                <h4 class="row-title mb-1"><a href="blog-detail.html?post=cryogenic-spindle"
+                                        class="text-inherit">Cryogenic Spindle Shrink-Fitting: Restoring Runout to
+                                        &plusmn;0.002mm</a></h4>
+                                <p class="row-excerpt text-silver mb-0">Thermal sleeve contraction procedures for heavy
+                                    5-axis CNC machining centers without thermal distortion.</p>
+                            </div>
+                            <div class="col-md-3 col-xl-3 text-md-end">
+                                <span class="row-author d-block text-silver small">Elena Rostova, PE &bull; 7 min</span>
+                                <a href="blog-detail.html?post=cryogenic-spindle"
+                                    class="row-link text-yellow fw-bold">Read Briefing <i
+                                        class="bi bi-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Row 5 -->
+                    <article class="archive-article-row p-4 rounded-3 mb-3" data-category="overhaul"
+                        data-slug="laser-interferometer"
+                        data-title="Laser Interferometer Pitch and Yaw Calibration on 12-Meter Machine Beds"
+                        data-author="Dr. Marcus Vance">
+                        <div class="row align-items-center g-3">
+                            <div class="col-md-2 col-xl-2">
+                                <span class="row-date d-block">NOV 05, 2026</span>
+                                <span class="row-cat-pill">OVERHAUL</span>
+                            </div>
+                            <div class="col-md-7 col-xl-7">
+                                <h4 class="row-title mb-1"><a href="blog-detail.html?post=laser-interferometer"
+                                        class="text-inherit">Laser Interferometer Pitch &amp; Yaw Calibration on
+                                        12-Meter Machine Beds</a></h4>
+                                <p class="row-excerpt text-silver mb-0">Correcting cumulative Abbe error and dynamic
+                                    foundation thermal distortion on heavy gantry milling frames.</p>
+                            </div>
+                            <div class="col-md-3 col-xl-3 text-md-end">
+                                <span class="row-author d-block text-silver small">Dr. Marcus Vance &bull; 10 min</span>
+                                <a href="blog-detail.html?post=laser-interferometer"
+                                    class="row-link text-yellow fw-bold">Read Briefing <i
+                                        class="bi bi-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Row 6 -->
+                    <article class="archive-article-row p-4 rounded-3 mb-3" data-category="predictive"
+                        data-slug="oil-cleanliness"
+                        data-title="ISO 4406 Oil Cleanliness Standards in Stamping Press Lubrication"
+                        data-author="Arthur Pendelton">
+                        <div class="row align-items-center g-3">
+                            <div class="col-md-2 col-xl-2">
+                                <span class="row-date d-block">OCT 28, 2026</span>
+                                <span class="row-cat-pill">PREDICTIVE</span>
+                            </div>
+                            <div class="col-md-7 col-xl-7">
+                                <h4 class="row-title mb-1"><a href="blog-detail.html?post=oil-cleanliness"
+                                        class="text-inherit">ISO 4406 Oil Cleanliness Standards in Stamping Press
+                                        Lubrication Circuits</a></h4>
+                                <p class="row-excerpt text-silver mb-0">Spectrometric ferrous debris profiling and
+                                    continuous multi-stage centrifuge filtration to eliminate cylinder scoring.</p>
+                            </div>
+                            <div class="col-md-3 col-xl-3 text-md-end">
+                                <span class="row-author d-block text-silver small">Arthur Pendelton, PE &bull; 6
+                                    min</span>
+                                <a href="blog-detail.html?post=oil-cleanliness"
+                                    class="row-link text-yellow fw-bold">Read Briefing <i
+                                        class="bi bi-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Row 7 -->
+                    <article class="archive-article-row p-4 rounded-3 mb-3" data-category="automation"
+                        data-slug="servo-tuning"
+                        data-title="PLC Servo Tuning to Eliminate Resonant Chatter in High-Speed Milling"
+                        data-author="David Chen">
+                        <div class="row align-items-center g-3">
+                            <div class="col-md-2 col-xl-2">
+                                <span class="row-date d-block">OCT 15, 2026</span>
+                                <span class="row-cat-pill">AUTOMATION</span>
+                            </div>
+                            <div class="col-md-7 col-xl-7">
+                                <h4 class="row-title mb-1"><a href="blog-detail.html?post=servo-tuning"
+                                        class="text-inherit">PLC Servo Tuning to Eliminate Resonant Chatter in
+                                        High-Speed Milling</a></h4>
+                                <p class="row-excerpt text-silver mb-0">Bode plot frequency analysis and adaptive notch
+                                    filter implementation for aerospace titanium machining.</p>
+                            </div>
+                            <div class="col-md-3 col-xl-3 text-md-end">
+                                <span class="row-author d-block text-silver small">David Chen &bull; 9 min</span>
+                                <a href="blog-detail.html?post=servo-tuning" class="row-link text-yellow fw-bold">Read
+                                    Briefing <i class="bi bi-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Row 8 -->
+                    <article class="archive-article-row p-4 rounded-3 mb-3" data-category="overhaul"
+                        data-slug="turcite-scraping"
+                        data-title="Turcite-B Way Liner Application and Hand Scraping Procedures"
+                        data-author="Elena Rostova">
+                        <div class="row align-items-center g-3">
+                            <div class="col-md-2 col-xl-2">
+                                <span class="row-date d-block">OCT 02, 2026</span>
+                                <span class="row-cat-pill">OVERHAUL</span>
+                            </div>
+                            <div class="col-md-7 col-xl-7">
+                                <h4 class="row-title mb-1"><a href="blog-detail.html?post=turcite-scraping"
+                                        class="text-inherit">Turcite-B Way Liner Application and Hand Scraping
+                                        Procedures for Zero Stick-Slip</a></h4>
+                                <p class="row-excerpt text-silver mb-0">Achieving 25 contact points per square inch on
+                                    precision cast-iron machine ways for heavy lathe saddles.</p>
+                            </div>
+                            <div class="col-md-3 col-xl-3 text-md-end">
+                                <span class="row-author d-block text-silver small">Elena Rostova, PE &bull; 11
+                                    min</span>
+                                <a href="blog-detail.html?post=turcite-scraping"
+                                    class="row-link text-yellow fw-bold">Read Briefing <i
+                                        class="bi bi-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SECTION 10: FINAL CTA – STAY AHEAD OF DOWNTIME ================= -->
+        <section class="journal-cta-section position-relative d-flex align-items-center" id="journalCta">
+            <div class="journal-cta-scrim"></div>
+            <div class="container position-relative z-3 text-center">
+                <div class="cta-amber-line mx-auto mb-4"></div>
+                <div class="eyebrow justify-content-center text-yellow mb-3">
+                    <span></span> THE MACHINACARE INTELLIGENCE DISPATCH <span></span>
+                </div>
+                <h2 class="journal-cta-headline text-white mb-3">
+                    Knowledge That Keeps<br>
+                    <span class="text-yellow title-yellow-italic">Industry Moving.</span>
+                </h2>
+                <p class="journal-cta-lead mx-auto mb-5" style="max-width: 650px;">
+                    Subscribe to the MachinaCare Engineering Journal. Receive peer-reviewed technical whitepapers,
+                    failure root-cause blueprints, and plant maintenance telemetry directly to your inbox every month.
+                </p>
+
+                <!-- Newsletter Form -->
+                <div class="journal-newsletter-box mx-auto p-2 rounded-pill mb-4" style="max-width: 580px;">
+                    <form class="d-flex align-items-center w-100" id="journalNewsletterForm">
+                        <input type="email"
+                            class="form-control newsletter-input border-0 bg-transparent text-white px-4"
+                            placeholder="Enter your engineering email..." required id="journalEmailInput">
+                        <button type="submit" class="btn btn-accent rounded-pill px-4 py-3 fw-bold flex-shrink-0">
+                            Subscribe to Journal <i class="bi bi-arrow-up-right"></i>
+                        </button>
+                    </form>
+                </div>
+                <div id="newsletterSuccess" class="text-yellow fw-bold mb-3 d-none">
+                    <i class="bi bi-check-circle-fill"></i> Thank you for subscribing. Volume 04 technical briefings
+                    have been queued to your inbox.
+                </div>
+
+                <div
+                    class="journal-cta-trust-tags d-flex align-items-center justify-content-center gap-4 flex-wrap text-silver small">
+                    <span><i class="bi bi-shield-check text-yellow"></i> Zero Commercial Spam</span>
+                    <span>&bull;</span>
+                    <span><i class="bi bi-cpu text-yellow"></i> Aerospace &amp; Heavy Industrial Audience</span>
+                    <span>&bull;</span>
+                    <span><i class="bi bi-patch-check text-yellow"></i> ISO 9001 Certified Editorial</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= SITE FOOTER ================= -->
+        <!-- ================= FOOTER ================= -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-main">
+                <!-- Brand Column -->
+                <div class="footer-brand">
+                    <a class="navbar-brand" href="index.html">
+                        <span class="brand-mark"><i class="bi bi-gear-wide-connected"></i></span>
+                        <span class="brand-copy">Machina<span>Care</span><small>INDUSTRIAL SOLUTIONS</small></span>
+                    </a>
+                    <p>Keeping heavy industry moving through dependable maintenance, precision mechanical overhauls, and 24/7 technical field engineering.</p>
+                    <div class="socials">
+                        <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- Column 1: Explore (All 8 Navlinks) -->
+                <div>
+                    <h6>Explore</h6>
+                    <a href="index.html">Home</a>
+                    <a href="home-2.html">Home 2</a>
+                    <a href="about.html">About Us</a>
+                    <a href="services.html">Services</a>
+                    <a href="equipment.html">Equipment</a>
+                    <a href="industries.html">Industries</a>
+                    <a href="blog.html">Engineering Journal</a>
+                    <a href="contact.html">Contact Us</a>
+                </div>
+
+                <!-- Column 2: Capabilities -->
+                <div>
+                    <h6>Capabilities</h6>
+                    <a href="service-detail.html?service=overhaul">Spindle Overhaul</a>
+                    <a href="service-detail.html?service=vibration">Predictive Vibration</a>
+                    <a href="service-detail.html?service=breakdown">Breakdown Triage</a>
+                    <a href="service-detail.html?service=commissioning">Laser Commissioning</a>
+                    <a href="equipment.html">Metrology Center</a>
+                </div>
+
+                <!-- Column 3: Support & Legal -->
+                <div>
+                    <h6>Support &amp; Legal</h6>
+                    <a href="faq.html">Technical FAQs</a>
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms &amp; Conditions</a>
+                    <a href="login.html">Client Service Portal</a>
+                    <a href="tel:18005550198" class="text-warning"><i class="bi bi-telephone-fill"></i> 24/7 Hotline</a>
+                </div>
+
+                <!-- Column 4: Emergency Dispatch -->
+                <div>
+                    <h6>Emergency Contact</h6>
+                    <p><i class="bi bi-telephone"></i> +1 (800) 555-0198</p>
+                    <p><i class="bi bi-envelope"></i> dispatch@machinacare.com</p>
+                    <p><i class="bi bi-clock"></i> 24/7 Rapid Response Desk</p>
+                    <a class="footer-cta" href="contact.html#enquiry">Talk to an Engineer <i class="bi bi-arrow-up-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <span>&copy; 2026 MachinaCare Industrial Solutions. All rights reserved.</span>
+                <div class="footer-legal-links">
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <span class="mx-2 text-secondary">&bull;</span>
+                    <a href="terms.html">Terms &amp; Conditions</a>
+                    <span class="mx-2 text-secondary">&bull;</span>
+                    <a href="faq.html">FAQs</a>
+                </div>
+                <span>Built for uptime. Driven by precision.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- GSAP & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/motion@latest/dist/motion.js"></script>
+    <script src="assets/js/main.js"></script>
+
+    <!-- Interactive Script for Journal Filtering, Live Search, Hotspots & Newsletter -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // ================= 01. GSAP ENTRANCE ANIMATIONS =================
+            if (typeof gsap !== 'undefined') {
+                const heroTl = gsap.timeline({ defaults: { ease: "power3.out" } });
+                heroTl.fromTo("#journalHeroBadge",
+                    { opacity: 0, y: -20 },
+                    { opacity: 1, y: 0, duration: 0.6 }
+                )
+                .fromTo("#journalHeroTitle",
+                    { opacity: 0, y: 25 },
+                    { opacity: 1, y: 0, duration: 0.7 },
+                    "-=0.4"
+                )
+                .fromTo("#journalGoldSweep",
+                    { opacity: 0, scaleX: 0, transformOrigin: "left center" },
+                    { opacity: 1, scaleX: 1, duration: 0.6, ease: "power2.inOut" },
+                    "-=0.4"
+                )
+                .fromTo("#journalHeroLead",
+                    { opacity: 0, y: 20 },
+                    { opacity: 1, y: 0, duration: 0.6 },
+                    "-=0.4"
+                )
+                .fromTo("#journalHeroMeta",
+                    { opacity: 0, y: 20 },
+                    { opacity: 1, y: 0, duration: 0.6 },
+                    "-=0.4"
+                )
+                .fromTo("#journalSideIndex",
+                    { opacity: 0, x: 30, scale: 0.97 },
+                    { opacity: 1, x: 0, scale: 1, duration: 0.8, ease: "power2.out" },
+                    "-=0.5"
+                );
+            }
+
+            // ================= 02. CATEGORY FILTERING (SECTION 03, SECTION 04 & SECTION 09) =================
+            const topicButtons = document.querySelectorAll('.topic-pill-btn');
+            const archiveCatButtons = document.querySelectorAll('.archive-cat-btn');
+            const blogCards = document.querySelectorAll('.blog-card-col');
+            const archiveRows = document.querySelectorAll('.archive-article-row');
+            const statusText = document.getElementById('blogFilterStatusText');
+
+            const disciplineNames = {
+                'all': 'All 10 Engineering Briefings',
+                'predictive': 'Predictive Maintenance (2 Articles)',
+                'overhaul': 'Machinery Overhaul (2 Articles)',
+                'automation': 'Industrial Automation (2 Articles)',
+                'hydraulics': 'Hydraulic Systems (2 Articles)',
+                'precision': 'Precision Engineering (2 Articles)'
+            };
+
+            function filterArticles(category) {
+                // 1. Sync button active states
+                topicButtons.forEach(b => {
+                    b.classList.toggle('active', b.dataset.topic === category);
+                });
+                archiveCatButtons.forEach(b => {
+                    b.classList.toggle('active', b.dataset.filter === category);
+                });
+
+                // 2. Filter Section 04 Blog Cards Grid
+                let visibleCount = 0;
+                blogCards.forEach(col => {
+                    const colCat = col.dataset.discipline;
+                    if (category === 'all' || colCat === category) {
+                        col.style.display = '';
+                        visibleCount++;
+                    } else {
+                        col.style.display = 'none';
+                    }
+                });
+
+                // 3. Update status text
+                if (statusText) {
+                    if (category === 'all') {
+                        statusText.innerHTML = `Showing All 10 Engineering Briefings &bull; Select a discipline to filter`;
+                    } else {
+                        statusText.innerHTML = `Filtered Discipline: <strong>${disciplineNames[category] || category}</strong> &bull; <a href="javascript:void(0)" class="text-yellow text-decoration-underline ms-1" id="btnResetBlogFilter">Reset Filter (Show All 10)</a>`;
+                        const resetBtn = document.getElementById('btnResetBlogFilter');
+                        if (resetBtn) {
+                            resetBtn.addEventListener('click', (e) => {
+                                e.preventDefault();
+                                filterArticles('all');
+                            });
+                        }
+                    }
+                }
+
+                // 4. Also filter Section 09 Archive Rows
+                archiveRows.forEach(row => {
+                    const rowCat = row.dataset.category;
+                    if (category === 'all' || rowCat === category) {
+                        row.style.display = '';
+                    } else {
+                        row.style.display = 'none';
+                    }
+                });
+            }
+
+            topicButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const category = btn.dataset.topic;
+                    filterArticles(category);
+                });
+            });
+
+            archiveCatButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const category = btn.dataset.filter;
+                    filterArticles(category);
+                });
+            });
+
+            // ================= 03. LIVE SEARCH (SECTION 09) =================
+            const searchInput = document.getElementById('journalSearchInput');
+            if (searchInput) {
+                searchInput.addEventListener('input', (e) => {
+                    const query = e.target.value.toLowerCase().trim();
+                    archiveRows.forEach(row => {
+                        const title = (row.dataset.title || '').toLowerCase();
+                        const author = (row.dataset.author || '').toLowerCase();
+                        const cat = (row.dataset.category || '').toLowerCase();
+                        const text = row.textContent.toLowerCase();
+
+                        if (!query || title.includes(query) || author.includes(query) || cat.includes(query) || text.includes(query)) {
+                            row.style.display = '';
+                        } else {
+                            row.style.display = 'none';
+                        }
+                    });
+                });
+            }
+
+            // Click handler to redirect archive rows to blog-detail.html?post=<slug>
+            archiveRows.forEach(row => {
+                row.addEventListener('click', (e) => {
+                    if (e.target.closest('a')) return;
+                    const slug = row.dataset.slug;
+                    if (slug) {
+                        window.location.href = `blog-detail.html?post=${slug}`;
+                    }
+                });
+            });
+
+            // ================= 04. CAD HOTSPOTS INTERACTION (SECTION 06) =================
+            const cadPins = document.querySelectorAll('.cad-pin');
+            const cadTitle = document.getElementById('cadTitle');
+            const cadSpec = document.getElementById('cadSpec');
+
+            cadPins.forEach(pin => {
+                const activatePin = () => {
+                    cadPins.forEach(p => p.classList.remove('active'));
+                    pin.classList.add('active');
+                    if (cadTitle) cadTitle.textContent = pin.dataset.title;
+                    if (cadSpec) cadSpec.innerHTML = pin.dataset.spec;
+                };
+                pin.addEventListener('mouseenter', activatePin);
+                pin.addEventListener('click', activatePin);
+            });
+
+            // ================= 05. NEWSLETTER FORM (SECTION 10) =================
+            const newsletterForm = document.getElementById('journalNewsletterForm');
+            const newsletterSuccess = document.getElementById('newsletterSuccess');
+            if (newsletterForm) {
+                newsletterForm.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    if (newsletterSuccess) {
+                        newsletterSuccess.classList.remove('d-none');
+                        newsletterForm.reset();
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>
