@@ -121,6 +121,20 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
+    // Sticky Header Scroll State Controller
+    const siteHeader = document.querySelector('.site-header');
+    if (siteHeader) {
+        const updateHeaderScroll = () => {
+            if (window.scrollY > 15) {
+                siteHeader.classList.add('is-scrolled');
+            } else {
+                siteHeader.classList.remove('is-scrolled');
+            }
+        };
+        window.addEventListener('scroll', updateHeaderScroll, { passive: true });
+        updateHeaderScroll();
+    }
+
     // ==========================================================================
     // FRAMER MOTION (MOTION.DEV) ENGINE & SCROLLING ANIMATION SYSTEM
     // ==========================================================================
